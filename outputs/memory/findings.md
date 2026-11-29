@@ -462,3 +462,16 @@ Hacker News (news.ycombinator.com) se aaj ke top 10 posts ka title aur link extr
 | 3 | Google's DeepCrossAttention achieves comparable model quality up to 3x faster | https://research.google/blog/supercharging-transformer-residual-connections/ |
 | 4 | Knuth: Moratorium on Error Reports | https://stanford.edu |
 | 5 | No per
+
+## 2026-11-29 11:47 — issue #?
+**DONE** Hacker News pe aaj ke top 10 posts ka title aur link nikaalo. CSV file banao.
+Hacker News ke aaj ke top 10 posts ka data extract kar liya using hn.algolia.com API (front_page tag).
+
+**CSV file:** `outputs/hn_top10_posts.csv`
+
+| Rank | Title | Link |
+|------|-------|------|
+| 1 | Audible removes download option for purchased audiobooks | https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks |
+| 2 | Silently degrading the model's capabilities is sabotage | https://twitter.com/TimSweeneyEpic/status/2126682647862862063 |
+| 3 | Show HN: I made a tiny live replica of SFO | https://tinysfo.com/ |
+| 4 | Gmail "Send as" ends January 2027 | https:
