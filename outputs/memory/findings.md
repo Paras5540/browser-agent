@@ -475,3 +475,15 @@ Hacker News ke aaj ke top 10 posts ka data extract kar liya using hn.algolia.com
 | 2 | Silently degrading the model's capabilities is sabotage | https://twitter.com/TimSweeneyEpic/status/2126682647862862063 |
 | 3 | Show HN: I made a tiny live replica of SFO | https://tinysfo.com/ |
 | 4 | Gmail "Send as" ends January 2027 | https:
+
+## 2026-11-30 13:13 — issue #?
+**DONE** Hacker News pe aaj ke top 10 posts ka title aur link nikaalo. CSV file banao.
+Hacker News (https://news.ycombinator.com) se aaj ke top 10 posts ka title aur link extract kar liya.
+
+**CSV file:** `outputs/hn_top10_posts.csv`
+
+| Rank | Title | Link |
+|------|-------|------|
+| 1 | Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs | https://github.com/QuixiAI/nvdriver |
+| 2 | People report Claude sabotages any ML-related projects/tasks | https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/ |
+| 3 | Ask HN: Apple suspended my dev account 69 days ago and no human will respond | https://news.ycombina

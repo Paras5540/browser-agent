@@ -1,11 +1,11 @@
 Rank,Title,Link
-1,Audible removes download option for purchased audiobooks,https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks
-2,Silently degrading the model's capabilities is sabotage,https://twitter.com/TimSweeneyEpic/status/2126682647862862063
-3,Show HN: I made a tiny live replica of SFO,https://tinysfo.com/
-4,Gmail "Send as" ends January 2027,https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing
-5,The importance of understanding what the fuck is going on,https://blog.jsbarretto.com/post/understanding
-6,PocketBase has moved off GitHub,https://github.com/pocketbase/pocketbase/issues/7872
-7,Attention Kmart shoppers – music played over the store PA,https://www.attentionshoppers.net/
-8,Computer Disease (2020),https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/
-9,Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan,https://adamgreenough.net/blog/wordpress-php-versions/
-10,Optimizing Rustc's next trait solver,https://donsz.nl/blog/optimizing-rustcs-next-trait-solver
+1,Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs,https://github.com/QuixiAI/nvdriver
+2,People report Claude sabotages any ML-related projects/tasks,https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/
+3,Ask HN: Apple suspended my dev account 69 days ago and no human will respond,https://news.ycombinator.com/item?id=50697631
+4,Roc version 0.1.0, eight years in the making,https://rtfeldman.com/roc-0.1.0
+5,Sudoku's Hidden Rule,https://cyrusjavan.com/posts/solving-with-uniqueness/
+6,Open-source, GPU-first EM simulation and automated meshing for KiCad,https://github.com/0xSufi/fieldforge
+7,The state of Rust allocators in 2026: stabilised,https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/
+8,Post-quantum encryption adoption,https://radar.cloudflare.com/post-quantum
+9,Claude and I found a dwarf planet candidate,https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate
+10,If you want failover to work well, use it often,https://bencane.com/posts/2026-11-25-failover-often/

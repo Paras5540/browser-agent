@@ -51,47 +51,45 @@ Hacker News (https://news.ycombinator.com) se aaj ke top 10 posts ka title aur l
 |------|-------|------|
 | 1 | Binance-hacker-1029 –
 
-**Time:** 5m 16s · **Steps:** 16 · **Phases:** 1
+**Time:** 1m 3s · **Steps:** 6 · **Phases:** 1
 
 ---
 
 **Captures** (Files tab me download):
-- [final-task-787796.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/c2c77d329117cd8f383bc56b77e6c2a4e0ebbc00/outputs/final-task-787796.jpg)
-- [final-task-799681.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/c2c77d329117cd8f383bc56b77e6c2a4e0ebbc00/outputs/final-task-799681.jpg)
-- [final-task-826495.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/c2c77d329117cd8f383bc56b77e6c2a4e0ebbc00/outputs/final-task-826495.jpg)
-- [final-task-924660.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/c2c77d329117cd8f383bc56b77e6c2a4e0ebbc00/outputs/final-task-924660.jpg)
-- [final-task-952556.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/c2c77d329117cd8f383bc56b77e6c2a4e0ebbc00/outputs/final-task-952556.jpg)
-- [final-task-953089.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/c2c77d329117cd8f383bc56b77e6c2a4e0ebbc00/outputs/final-task-953089.jpg)
-- [final-task-955033.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/c2c77d329117cd8f383bc56b77e6c2a4e0ebbc00/outputs/final-task-955033.jpg)
-- [hn_top10_posts.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/c2c77d329117cd8f383bc56b77e6c2a4e0ebbc00/outputs/hn_top10_posts.jpg)
+- [final-task-787796.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/5a749fe94230c1f507373a3902c5b7e6a2aa2cf3/outputs/final-task-787796.jpg)
+- [final-task-799681.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/5a749fe94230c1f507373a3902c5b7e6a2aa2cf3/outputs/final-task-799681.jpg)
+- [final-task-826495.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/5a749fe94230c1f507373a3902c5b7e6a2aa2cf3/outputs/final-task-826495.jpg)
+- [final-task-924660.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/5a749fe94230c1f507373a3902c5b7e6a2aa2cf3/outputs/final-task-924660.jpg)
+- [final-task-952556.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/5a749fe94230c1f507373a3902c5b7e6a2aa2cf3/outputs/final-task-952556.jpg)
+- [final-task-953089.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/5a749fe94230c1f507373a3902c5b7e6a2aa2cf3/outputs/final-task-953089.jpg)
+- [final-task-955033.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/5a749fe94230c1f507373a3902c5b7e6a2aa2cf3/outputs/final-task-955033.jpg)
+- [hn_top10_posts.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/5a749fe94230c1f507373a3902c5b7e6a2aa2cf3/outputs/hn_top10_posts.jpg)
 
-Hacker News ke aaj ke top 10 posts ka data extract kar liya using hn.algolia.com API (front_page tag).
+Hacker News (https://news.ycombinator.com) se aaj ke top 10 posts ka title aur link extract kar liya.
 
 **CSV file:** `outputs/hn_top10_posts.csv`
 
 | Rank | Title | Link |
 |------|-------|------|
-| 1 | Audible removes download option for purchased audiobooks | https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks |
-| 2 | Silently degrading the model's capabilities is sabotage | https://twitter.com/TimSweeneyEpic/status/2126682647862862063 |
-| 3 | Show HN: I made a tiny live replica of SFO | https://tinysfo.com/ |
-| 4 | Gmail "Send as" ends January 2027 | https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing |
-| 5 | The importance of understanding what the fuck is going on | https://blog.jsbarretto.com/post/understanding |
-| 6 | PocketBase has moved off GitHub | https://github.com/pocketbase/pocketbase/issues/7872 |
-| 7 | Attention Kmart shoppers – music played over the store PA | https://www.attentionshoppers.net/ |
-| 8 | Computer Disease (2020) | https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/ |
-| 9 | Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan | https://adamgreenough.net/blog/wordpress-php-versions/ |
-| 10 | Optimizing Rustc's next trait solver | https://donsz.nl/blog/optimizing-rustcs-next-trait-solver |
+| 1 | Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs | https://github.com/QuixiAI/nvdriver |
+| 2 | People report Claude sabotages any ML-related projects/tasks | https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/ |
+| 3 | Ask HN: Apple suspended my dev account 69 days ago and no human will respond | https://news.ycombinator.com/item?id=50697631 |
+| 4 | Roc version 0.1.0, eight years in the making | https://rtfeldman.com/roc-0.1.0 |
+| 5 | Sudoku's Hidden Rule | https://cyrusjavan.com/posts/solving-with-uniqueness/ |
+| 6 | Open-source, GPU-first EM simulation and automated meshing for KiCad | https://github.com/0xSufi/fieldforge |
+| 7 | The state of Rust allocators in 2026: stabilised | https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/ |
+| 8 | Post-quantum encryption adoption | https://radar.cloudflare.com/post-quantum |
+| 9 | Claude and I found a dwarf planet candidate | https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate |
+| 10 | If you want failover to work well, use it often | https://bencane.com/posts/2026-11-25-failover-often/ |
 
-Source: https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=10
+Source: https://news.ycombinator.com
 
 ```json
 {
   "status": "success",
   "goal": "Hacker News pe aaj ke top 10 posts ka title aur link nikaalo. CSV file banao.",
-  "answer": "Hacker News ke aaj ke top 10 posts ka data extract kar liya using hn.algolia.com API (front_page tag).\n\n**CSV file:** `outputs/hn_top10_posts.csv`\n\n| Rank | Title | Link |\n|------|-------|------|\n| 1 | Audible removes download option for purchased audiobooks | https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks |\n| 2 | Silently degrading the model's capabilities is sabotage | https://twitter.com/TimSweeneyEpic/status/2126682647862862063 |\n| 3 | Show HN: I made a tiny live replica of SFO | https://tinysfo.com/ |\n| 4 | Gmail \"Send as\" ends January 2027 | https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing |\n| 5 | The importance of understanding what the fuck is going on | https://blog.jsbarretto.com/post/understanding |\n| 6 | PocketBase has moved off GitHub | https://github.com/pocketbase/pocketbase/issues/7872 |\n| 7 | Attention Kmart shoppers – music played over the store PA | https://www.attentionshoppers.net/ |\n| 8 | Computer Disease (2020) | https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/ |\n| 9 | Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan | https://adamgreenough.net/blog/wordpress-php-versions/ |\n| 10 | Optimizing Rustc's next trait solver | https://donsz.nl/blog/optimizing-rustcs-next-trait-solver |\n\nSource: https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=10",
-  "data": {
-    "hn_top10_source": "hn.algolia.com API, front_page tag, 10 hits"
-  },
+  "answer": "Hacker News (https://news.ycombinator.com) se aaj ke top 10 posts ka title aur link extract kar liya.\n\n**CSV file:** `outputs/hn_top10_posts.csv`\n\n| Rank | Title | Link |\n|------|-------|------|\n| 1 | Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs | https://github.com/QuixiAI/nvdriver |\n| 2 | People report Claude sabotages any ML-related projects/tasks | https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/ |\n| 3 | Ask HN: Apple suspended my dev account 69 days ago and no human will respond | https://news.ycombinator.com/item?id=50697631 |\n| 4 | Roc version 0.1.0, eight years in the making | https://rtfeldman.com/roc-0.1.0 |\n| 5 | Sudoku's Hidden Rule | https://cyrusjavan.com/posts/solving-with-uniqueness/ |\n| 6 | Open-source, GPU-first EM simulation and automated meshing for KiCad | https://github.com/0xSufi/fieldforge |\n| 7 | The state of Rust allocators in 2026: stabilised | https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/ |\n| 8 | Post-quantum encryption adoption | https://radar.cloudflare.com/post-quantum |\n| 9 | Claude and I found a dwarf planet candidate | https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate |\n| 10 | If you want failover to work well, use it often | https://bencane.com/posts/2026-11-25-failover-often/ |\n\nSource: https://news.ycombinator.com",
+  "data": {},
   "captures": [
     "final-task-924660.jpg",
     "final-task-952556.jpg",
@@ -100,45 +98,31 @@ Source: https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=10
     "hn_top10_posts.jpg"
   ],
   "files": [
-    "result-1795780791079.md",
     "result-1795866295214.md",
+    "result-1795952830010.md",
     "result-e899545c.md",
     "sites.csv",
     "user_email_setup.md"
   ],
-  "steps": 16,
+  "steps": 6,
   "score": null,
   "phases": 1
 }
 ```
 
-<details><summary>Data board (saved fields)</summary>
+<details><summary>Work report (6 entries)</summary>
 
-- hn_top10_source = hn.algolia.com API, front_page tag, 10 hits
-
-</details>
-
-<details><summary>Work report (16 entries)</summary>
-
-- 11:42:18  Plan:
-1. Open https://news.ycombinator.com in browser
-2. Extract top 10 post titles and their URLs from the front page
-3. Create CSV file at `outputs/hn_top10_posts.csv` with columns: Rank, Title, Link
-4. Verify the CSV file was created successfully
-- 11:42:25  khol raha hoon — news.ycombinator.com
-- 11:42:27  khol raha hoon — hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=10
-- 11:42:43  page ka content padh raha hoon
-- 11:43:20  extract_json
-- 11:43:34  page ka content padh raha hoon
-- 11:44:30  file bana raha hoon — hn_top10_posts.csv
-- 11:44:32  khol raha hoon — hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=10
-- 11:45:31  page ka content padh raha hoon
-- 11:45:34  khol raha hoon — hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=10&
-- 11:46:00  khol raha hoon — hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=10&
-- 11:46:02  page ka content padh raha hoon
-- 11:46:45  file bana raha hoon — hn_top10_posts.csv
-- 11:47:01  save_field
-- 11:47:06  kaam khatam kar raha hoon
-- 11:47:06  VERIFY Verify: undefined% ✓ poora
+- 13:12:40  Plan:
+1. Open Hacker News (https://news.ycombinator.com)
+2. Identify the top 10 posts from the front page
+3. Extract the title and URL for each post
+4. Create CSV file with columns: Rank, Title, Link
+5. Save file to outputs/hn_top10_posts.csv
+6. Verify the CSV content is correct
+- 13:12:49  khol raha hoon — news.ycombinator.com
+- 13:12:54  extract_links
+- 13:12:58  file bana raha hoon — hn_top10_posts.csv
+- 13:13:36  kaam khatam kar raha hoon
+- 13:13:36  VERIFY Verify: undefined% ✓ poora
 
 </details>
