@@ -1,4 +1,4 @@
-# Task result — SUCCESS
+# Task result — INCOMPLETE
 
 **Goal:** Hacker News pe aaj ke top 10 posts ka title aur link nikaalo. CSV file banao.
 
@@ -51,44 +51,32 @@ Hacker News (https://news.ycombinator.com) se aaj ke top 10 posts ka title aur l
 |------|-------|------|
 | 1 | Binance-hacker-1029 –
 
-**Time:** 1m 3s · **Steps:** 6 · **Phases:** 1
+**Time:** 27s · **Steps:** 6
 
 ---
 
 **Captures** (Files tab me download):
-- [final-task-787796.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/5a749fe94230c1f507373a3902c5b7e6a2aa2cf3/outputs/final-task-787796.jpg)
-- [final-task-799681.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/5a749fe94230c1f507373a3902c5b7e6a2aa2cf3/outputs/final-task-799681.jpg)
-- [final-task-826495.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/5a749fe94230c1f507373a3902c5b7e6a2aa2cf3/outputs/final-task-826495.jpg)
-- [final-task-924660.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/5a749fe94230c1f507373a3902c5b7e6a2aa2cf3/outputs/final-task-924660.jpg)
-- [final-task-952556.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/5a749fe94230c1f507373a3902c5b7e6a2aa2cf3/outputs/final-task-952556.jpg)
-- [final-task-953089.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/5a749fe94230c1f507373a3902c5b7e6a2aa2cf3/outputs/final-task-953089.jpg)
-- [final-task-955033.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/5a749fe94230c1f507373a3902c5b7e6a2aa2cf3/outputs/final-task-955033.jpg)
-- [hn_top10_posts.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/5a749fe94230c1f507373a3902c5b7e6a2aa2cf3/outputs/hn_top10_posts.jpg)
+- [final-task-799681.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/92e57cd42836e2b211b7bd934587de2c5ec23f6a/outputs/final-task-799681.jpg)
+- [final-task-826495.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/92e57cd42836e2b211b7bd934587de2c5ec23f6a/outputs/final-task-826495.jpg)
+- [final-task-907044.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/92e57cd42836e2b211b7bd934587de2c5ec23f6a/outputs/final-task-907044.jpg)
+- [final-task-924660.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/92e57cd42836e2b211b7bd934587de2c5ec23f6a/outputs/final-task-924660.jpg)
+- [final-task-952556.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/92e57cd42836e2b211b7bd934587de2c5ec23f6a/outputs/final-task-952556.jpg)
+- [final-task-953089.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/92e57cd42836e2b211b7bd934587de2c5ec23f6a/outputs/final-task-953089.jpg)
+- [final-task-955033.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/92e57cd42836e2b211b7bd934587de2c5ec23f6a/outputs/final-task-955033.jpg)
+- [hn_top10_posts.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/92e57cd42836e2b211b7bd934587de2c5ec23f6a/outputs/hn_top10_posts.jpg)
 
-Hacker News (https://news.ycombinator.com) se aaj ke top 10 posts ka title aur link extract kar liya.
+## ❌ Agent fail ho gaya
 
-**CSV file:** `outputs/hn_top10_posts.csv`
+```
+meta/llama-3.3-70b-instruct 410: {"type":"about:blank","title":"Gone","status":410,"detail":"The model 'meta/llama-3.3-70b-instruct' has reached its end of life on 2026-08-26T09:00:00Z and is no longer available."}
 
-| Rank | Title | Link |
-|------|-------|------|
-| 1 | Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs | https://github.com/QuixiAI/nvdriver |
-| 2 | People report Claude sabotages any ML-related projects/tasks | https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/ |
-| 3 | Ask HN: Apple suspended my dev account 69 days ago and no human will respond | https://news.ycombinator.com/item?id=50697631 |
-| 4 | Roc version 0.1.0, eight years in the making | https://rtfeldman.com/roc-0.1.0 |
-| 5 | Sudoku's Hidden Rule | https://cyrusjavan.com/posts/solving-with-uniqueness/ |
-| 6 | Open-source, GPU-first EM simulation and automated meshing for KiCad | https://github.com/0xSufi/fieldforge |
-| 7 | The state of Rust allocators in 2026: stabilised | https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/ |
-| 8 | Post-quantum encryption adoption | https://radar.cloudflare.com/post-quantum |
-| 9 | Claude and I found a dwarf planet candidate | https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate |
-| 10 | If you want failover to work well, use it often | https://bencane.com/posts/2026-11-25-failover-often/ |
-
-Source: https://news.ycombinator.com
+```
 
 ```json
 {
-  "status": "success",
+  "status": "incomplete",
   "goal": "Hacker News pe aaj ke top 10 posts ka title aur link nikaalo. CSV file banao.",
-  "answer": "Hacker News (https://news.ycombinator.com) se aaj ke top 10 posts ka title aur link extract kar liya.\n\n**CSV file:** `outputs/hn_top10_posts.csv`\n\n| Rank | Title | Link |\n|------|-------|------|\n| 1 | Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs | https://github.com/QuixiAI/nvdriver |\n| 2 | People report Claude sabotages any ML-related projects/tasks | https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/ |\n| 3 | Ask HN: Apple suspended my dev account 69 days ago and no human will respond | https://news.ycombinator.com/item?id=50697631 |\n| 4 | Roc version 0.1.0, eight years in the making | https://rtfeldman.com/roc-0.1.0 |\n| 5 | Sudoku's Hidden Rule | https://cyrusjavan.com/posts/solving-with-uniqueness/ |\n| 6 | Open-source, GPU-first EM simulation and automated meshing for KiCad | https://github.com/0xSufi/fieldforge |\n| 7 | The state of Rust allocators in 2026: stabilised | https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/ |\n| 8 | Post-quantum encryption adoption | https://radar.cloudflare.com/post-quantum |\n| 9 | Claude and I found a dwarf planet candidate | https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate |\n| 10 | If you want failover to work well, use it often | https://bencane.com/posts/2026-11-25-failover-often/ |\n\nSource: https://news.ycombinator.com",
+  "answer": "## ❌ Agent fail ho gaya\n\n```\nmeta/llama-3.3-70b-instruct 410: {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"The model 'meta/llama-3.3-70b-instruct' has reached its end of life on 2026-08-26T09:00:00Z and is no longer available.\"}\n\n```",
   "data": {},
   "captures": [
     "final-task-924660.jpg",
@@ -98,31 +86,29 @@ Source: https://news.ycombinator.com
     "hn_top10_posts.jpg"
   ],
   "files": [
-    "result-1795866295214.md",
     "result-1795952830010.md",
+    "result-1796044418873.md",
     "result-e899545c.md",
     "sites.csv",
     "user_email_setup.md"
   ],
   "steps": 6,
   "score": null,
-  "phases": 1
+  "phases": null
 }
 ```
 
 <details><summary>Work report (6 entries)</summary>
 
-- 13:12:40  Plan:
-1. Open Hacker News (https://news.ycombinator.com)
-2. Identify the top 10 posts from the front page
-3. Extract the title and URL for each post
-4. Create CSV file with columns: Rank, Title, Link
-5. Save file to outputs/hn_top10_posts.csv
-6. Verify the CSV content is correct
-- 13:12:49  khol raha hoon — news.ycombinator.com
-- 13:12:54  extract_links
-- 13:12:58  file bana raha hoon — hn_top10_posts.csv
-- 13:13:36  kaam khatam kar raha hoon
-- 13:13:36  VERIFY Verify: undefined% ✓ poora
+- 20:44:48  Plan:
+1. Open Hacker News (news.ycombinator.com) in browser
+2. Extract top 10 post titles and URLs from the front page
+3. Create CSV file with columns: Rank, Title, Link
+4. Save as `outputs/hn_top10_posts.csv`
+- 20:44:51  khol raha hoon — news.ycombinator.com
+- 20:44:52  --- dahl limit — 70s baad wapas, ab agla model
+- 20:44:53  --- Provider switch: dahl → groq (memory carry)
+- 20:44:53  extract_json
+- 20:44:53  --- groq limit — 70s baad wapas, ab agla model
 
 </details>

@@ -487,3 +487,12 @@ Hacker News (https://news.ycombinator.com) se aaj ke top 10 posts ka title aur l
 | 1 | Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs | https://github.com/QuixiAI/nvdriver |
 | 2 | People report Claude sabotages any ML-related projects/tasks | https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/ |
 | 3 | Ask HN: Apple suspended my dev account 69 days ago and no human will respond | https://news.ycombina
+
+## 2026-12-01 20:45 — issue #?
+**INCOMPLETE** Hacker News pe aaj ke top 10 posts ka title aur link nikaalo. CSV file banao.
+## ❌ Agent fail ho gaya
+
+```
+meta/llama-3.3-70b-instruct 410: {"type":"about:blank","title":"Gone","status":410,"detail":"The model 'meta/llama-3.3-70b-instruct' has reached its end of life on 2026-08-26T09:00:00Z and is no longer available."}
+
+```
