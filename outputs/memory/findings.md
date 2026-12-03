@@ -496,3 +496,15 @@ Hacker News (https://news.ycombinator.com) se aaj ke top 10 posts ka title aur l
 meta/llama-3.3-70b-instruct 410: {"type":"about:blank","title":"Gone","status":410,"detail":"The model 'meta/llama-3.3-70b-instruct' has reached its end of life on 2026-08-26T09:00:00Z and is no longer available."}
 
 ```
+
+## 2026-12-03 01:55 — issue #?
+**DONE** Hacker News pe aaj ke top 10 posts ka title aur link nikaalo. CSV file banao.
+Hacker News (https://news.ycombinator.com) se aaj ke top 10 posts ka title aur link extract kar liya.
+
+**CSV file:** `outputs/hn_top10_posts.csv`
+
+| Rank | Title | Link |
+|------|-------|------|
+| 1 | Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth | https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html |
+| 2 | NSA advises immediate transition to post-quantum cryptography | https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/ |
+| 3 |

@@ -1,4 +1,4 @@
-# Task result — INCOMPLETE
+# Task result — SUCCESS
 
 **Goal:** Hacker News pe aaj ke top 10 posts ka title aur link nikaalo. CSV file banao.
 
@@ -51,64 +51,87 @@ Hacker News (https://news.ycombinator.com) se aaj ke top 10 posts ka title aur l
 |------|-------|------|
 | 1 | Binance-hacker-1029 –
 
-**Time:** 27s · **Steps:** 6
+**Time:** 3m 4s · **Steps:** 16 · **Phases:** 1
 
 ---
 
 **Captures** (Files tab me download):
-- [final-task-799681.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/92e57cd42836e2b211b7bd934587de2c5ec23f6a/outputs/final-task-799681.jpg)
-- [final-task-826495.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/92e57cd42836e2b211b7bd934587de2c5ec23f6a/outputs/final-task-826495.jpg)
-- [final-task-907044.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/92e57cd42836e2b211b7bd934587de2c5ec23f6a/outputs/final-task-907044.jpg)
-- [final-task-924660.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/92e57cd42836e2b211b7bd934587de2c5ec23f6a/outputs/final-task-924660.jpg)
-- [final-task-952556.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/92e57cd42836e2b211b7bd934587de2c5ec23f6a/outputs/final-task-952556.jpg)
-- [final-task-953089.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/92e57cd42836e2b211b7bd934587de2c5ec23f6a/outputs/final-task-953089.jpg)
-- [final-task-955033.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/92e57cd42836e2b211b7bd934587de2c5ec23f6a/outputs/final-task-955033.jpg)
-- [hn_top10_posts.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/92e57cd42836e2b211b7bd934587de2c5ec23f6a/outputs/hn_top10_posts.jpg)
+- [final-task-826495.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/d761ca2ee5b1a08f5859183e95a0286ab501915b/outputs/final-task-826495.jpg)
+- [final-task-907044.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/d761ca2ee5b1a08f5859183e95a0286ab501915b/outputs/final-task-907044.jpg)
+- [final-task-924660.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/d761ca2ee5b1a08f5859183e95a0286ab501915b/outputs/final-task-924660.jpg)
+- [final-task-951993.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/d761ca2ee5b1a08f5859183e95a0286ab501915b/outputs/final-task-951993.jpg)
+- [final-task-952556.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/d761ca2ee5b1a08f5859183e95a0286ab501915b/outputs/final-task-952556.jpg)
+- [final-task-953089.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/d761ca2ee5b1a08f5859183e95a0286ab501915b/outputs/final-task-953089.jpg)
+- [final-task-955033.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/d761ca2ee5b1a08f5859183e95a0286ab501915b/outputs/final-task-955033.jpg)
+- [hn_top10_posts.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/d761ca2ee5b1a08f5859183e95a0286ab501915b/outputs/hn_top10_posts.jpg)
 
-## ❌ Agent fail ho gaya
+Hacker News (https://news.ycombinator.com) se aaj ke top 10 posts ka title aur link extract kar liya.
 
-```
-meta/llama-3.3-70b-instruct 410: {"type":"about:blank","title":"Gone","status":410,"detail":"The model 'meta/llama-3.3-70b-instruct' has reached its end of life on 2026-08-26T09:00:00Z and is no longer available."}
+**CSV file:** `outputs/hn_top10_posts.csv`
 
-```
+| Rank | Title | Link |
+|------|-------|------|
+| 1 | Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth | https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html |
+| 2 | NSA advises immediate transition to post-quantum cryptography | https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/ |
+| 3 | What to Make of the NSA Advisory | https://words.filippo.io/nsa-advisory/ |
+| 4 | The end of freelance web development | https://marcarea.com/weblog/2026/11/04/ai-and-me |
+| 5 | The Michigan Left is a clever highway fix for cutting left-turn crashes | https://www.jalopnik.com/2329199/highway-michigan-left-turn-crashes-median-u-turn/ |
+| 6 | Nvidia partners with SpaceX to launch datacenters into space | https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880 |
+| 7 | After a year of tinkering, my factory is finally running smoothly | https://twitter.com/Steve_Yegge/status/2127977854944288923 |
+| 8 | Amber Eye: a Slay the Spire engine approaching top-level play | https://8e9f.github.io/amber_eye/ |
+| 9 | Zig gets improved float parser/formatter | https://codeberg.org/ziglang/zig/pulls/37793 |
+| 10 | Anthropic and OpenAI should release their secret internal models | https://www.dwarkesh.com/p/no-internal-external-gap |
+
+Source: https://news.ycombinator.com
 
 ```json
 {
-  "status": "incomplete",
+  "status": "success",
   "goal": "Hacker News pe aaj ke top 10 posts ka title aur link nikaalo. CSV file banao.",
-  "answer": "## ❌ Agent fail ho gaya\n\n```\nmeta/llama-3.3-70b-instruct 410: {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"The model 'meta/llama-3.3-70b-instruct' has reached its end of life on 2026-08-26T09:00:00Z and is no longer available.\"}\n\n```",
+  "answer": "Hacker News (https://news.ycombinator.com) se aaj ke top 10 posts ka title aur link extract kar liya.\n\n**CSV file:** `outputs/hn_top10_posts.csv`\n\n| Rank | Title | Link |\n|------|-------|------|\n| 1 | Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth | https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html |\n| 2 | NSA advises immediate transition to post-quantum cryptography | https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/ |\n| 3 | What to Make of the NSA Advisory | https://words.filippo.io/nsa-advisory/ |\n| 4 | The end of freelance web development | https://marcarea.com/weblog/2026/11/04/ai-and-me |\n| 5 | The Michigan Left is a clever highway fix for cutting left-turn crashes | https://www.jalopnik.com/2329199/highway-michigan-left-turn-crashes-median-u-turn/ |\n| 6 | Nvidia partners with SpaceX to launch datacenters into space | https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880 |\n| 7 | After a year of tinkering, my factory is finally running smoothly | https://twitter.com/Steve_Yegge/status/2127977854944288923 |\n| 8 | Amber Eye: a Slay the Spire engine approaching top-level play | https://8e9f.github.io/amber_eye/ |\n| 9 | Zig gets improved float parser/formatter | https://codeberg.org/ziglang/zig/pulls/37793 |\n| 10 | Anthropic and OpenAI should release their secret internal models | https://www.dwarkesh.com/p/no-internal-external-gap |\n\nSource: https://news.ycombinator.com",
   "data": {},
   "captures": [
-    "final-task-924660.jpg",
+    "final-task-951993.jpg",
     "final-task-952556.jpg",
     "final-task-953089.jpg",
     "final-task-955033.jpg",
     "hn_top10_posts.jpg"
   ],
   "files": [
-    "result-1795952830010.md",
     "result-1796044418873.md",
+    "result-1796157909567.md",
     "result-e899545c.md",
     "sites.csv",
     "user_email_setup.md"
   ],
-  "steps": 6,
+  "steps": 16,
   "score": null,
-  "phases": null
+  "phases": 1
 }
 ```
 
-<details><summary>Work report (6 entries)</summary>
+<details><summary>Work report (17 entries)</summary>
 
-- 20:44:48  Plan:
-1. Open Hacker News (news.ycombinator.com) in browser
-2. Extract top 10 post titles and URLs from the front page
-3. Create CSV file with columns: Rank, Title, Link
-4. Save as `outputs/hn_top10_posts.csv`
-- 20:44:51  khol raha hoon — news.ycombinator.com
-- 20:44:52  --- dahl limit — 70s baad wapas, ab agla model
-- 20:44:53  --- Provider switch: dahl → groq (memory carry)
-- 20:44:53  extract_json
-- 20:44:53  --- groq limit — 70s baad wapas, ab agla model
+- 01:53:08  Plan:
+1. Open https://hn.algolia.com API to fetch today's top 10 HN posts
+2. Extract rank, title, and link for each of the top 10 posts
+3. Create CSV file at `outputs/hn_top10_posts.csv` with columns: Rank, Title, Link
+4. Verify the CSV file was created successfully with all 10 entries
+- 01:53:17  khol raha hoon — hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=10&
+- 01:53:23  khol raha hoon — hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=10
+- 01:53:27  page ka content padh raha hoon
+- 01:53:33  data nikaal raha hoon — pre
+- 01:53:48  khol raha hoon — news.ycombinator.com/
+- 01:53:51  extract_links
+- 01:54:13  extract_json
+- 01:54:14  FAIL extract_json — ERROR: page.evaluate: SyntaxError: Failed to execute 'querySelectorAll' on 'Docu
+- 01:54:21  extract_json
+- 01:54:53  data nikaal raha hoon — .titleline .titlelink
+- 01:55:19  data nikaal raha hoon — .titleline a
+- 01:55:22  data nikaal raha hoon — .titleline a
+- 01:55:28  data nikaal raha hoon — .titleline a
+- 01:55:40  file bana raha hoon — hn_top10_posts.csv
+- 01:55:51  kaam khatam kar raha hoon
+- 01:55:51  VERIFY Verify: undefined% ✓ poora
 
 </details>

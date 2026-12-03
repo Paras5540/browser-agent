@@ -1,11 +1,11 @@
 Rank,Title,Link
-1,Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs,https://github.com/QuixiAI/nvdriver
-2,People report Claude sabotages any ML-related projects/tasks,https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/
-3,Ask HN: Apple suspended my dev account 69 days ago and no human will respond,https://news.ycombinator.com/item?id=50697631
-4,Roc version 0.1.0, eight years in the making,https://rtfeldman.com/roc-0.1.0
-5,Sudoku's Hidden Rule,https://cyrusjavan.com/posts/solving-with-uniqueness/
-6,Open-source, GPU-first EM simulation and automated meshing for KiCad,https://github.com/0xSufi/fieldforge
-7,The state of Rust allocators in 2026: stabilised,https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/
-8,Post-quantum encryption adoption,https://radar.cloudflare.com/post-quantum
-9,Claude and I found a dwarf planet candidate,https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate
-10,If you want failover to work well, use it often,https://bencane.com/posts/2026-11-25-failover-often/
+1,Post Quantum WireGuard WireGuard v2 ongoing AI discoveries and so forth,https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html
+2,NSA advises immediate transition to post-quantum cryptography,https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/
+3,What to Make of the NSA Advisory,https://words.filippo.io/nsa-advisory/
+4,The end of freelance web development,https://marcarea.com/weblog/2026/11/04/ai-and-me
+5,The Michigan Left is a clever highway fix for cutting left-turn crashes,https://www.jalopnik.com/2329199/highway-michigan-left-turn-crashes-median-u-turn/
+6,Nvidia partners with SpaceX to launch datacenters into space,https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880
+7,After a year of tinkering my factory is finally running smoothly,https://twitter.com/Steve_Yegge/status/2127977854944288923
+8,Amber Eye a Slay the Spire engine approaching top-level play,https://8e9f.github.io/amber_eye/
+9,Zig gets improved float parser/formatter,https://codeberg.org/ziglang/zig/pulls/37793
+10,Anthropic and OpenAI should release their secret internal models,https://www.dwarkesh.com/p/no-internal-external-gap
