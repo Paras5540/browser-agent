@@ -508,3 +508,16 @@ Hacker News (https://news.ycombinator.com) se aaj ke top 10 posts ka title aur l
 | 1 | Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth | https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html |
 | 2 | NSA advises immediate transition to post-quantum cryptography | https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/ |
 | 3 |
+
+## 2026-12-04 04:02 — issue #?
+**DONE** Hacker News pe aaj ke top 10 posts ka title aur link nikaalo. CSV file banao.
+Hacker News (https://news.ycombinator.com) se aaj ke top 10 posts ka title aur link extract kar liya.
+
+**CSV file:** `outputs/hn_top10_posts.csv`
+
+| Rank | Title | Link |
+|------|-------|------|
+| 1 | I quit big tech to build with AI | https://drawsolve.com/blog/building-with-ai |
+| 2 | Qwen4-35B-A3B | https://huggingface.co/Qwen/Qwen4-35B-A3B |
+| 3 | Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090 | https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090 |
+| 4 | How far behind are open-weight models? | https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models

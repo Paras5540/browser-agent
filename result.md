@@ -51,19 +51,19 @@ Hacker News (https://news.ycombinator.com) se aaj ke top 10 posts ka title aur l
 |------|-------|------|
 | 1 | Binance-hacker-1029 –
 
-**Time:** 3m 4s · **Steps:** 16 · **Phases:** 1
+**Time:** 32s · **Steps:** 9 · **Phases:** 1
 
 ---
 
 **Captures** (Files tab me download):
-- [final-task-826495.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/d761ca2ee5b1a08f5859183e95a0286ab501915b/outputs/final-task-826495.jpg)
-- [final-task-907044.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/d761ca2ee5b1a08f5859183e95a0286ab501915b/outputs/final-task-907044.jpg)
-- [final-task-924660.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/d761ca2ee5b1a08f5859183e95a0286ab501915b/outputs/final-task-924660.jpg)
-- [final-task-951993.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/d761ca2ee5b1a08f5859183e95a0286ab501915b/outputs/final-task-951993.jpg)
-- [final-task-952556.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/d761ca2ee5b1a08f5859183e95a0286ab501915b/outputs/final-task-952556.jpg)
-- [final-task-953089.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/d761ca2ee5b1a08f5859183e95a0286ab501915b/outputs/final-task-953089.jpg)
-- [final-task-955033.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/d761ca2ee5b1a08f5859183e95a0286ab501915b/outputs/final-task-955033.jpg)
-- [hn_top10_posts.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/d761ca2ee5b1a08f5859183e95a0286ab501915b/outputs/hn_top10_posts.jpg)
+- [final-task-907044.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/b7883219674f196cf1b4242f0f111976aae5ae3c/outputs/final-task-907044.jpg)
+- [final-task-924660.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/b7883219674f196cf1b4242f0f111976aae5ae3c/outputs/final-task-924660.jpg)
+- [final-task-941185.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/b7883219674f196cf1b4242f0f111976aae5ae3c/outputs/final-task-941185.jpg)
+- [final-task-951993.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/b7883219674f196cf1b4242f0f111976aae5ae3c/outputs/final-task-951993.jpg)
+- [final-task-952556.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/b7883219674f196cf1b4242f0f111976aae5ae3c/outputs/final-task-952556.jpg)
+- [final-task-953089.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/b7883219674f196cf1b4242f0f111976aae5ae3c/outputs/final-task-953089.jpg)
+- [final-task-955033.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/b7883219674f196cf1b4242f0f111976aae5ae3c/outputs/final-task-955033.jpg)
+- [hn_top10_posts.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/b7883219674f196cf1b4242f0f111976aae5ae3c/outputs/hn_top10_posts.jpg)
 
 Hacker News (https://news.ycombinator.com) se aaj ke top 10 posts ka title aur link extract kar liya.
 
@@ -71,16 +71,16 @@ Hacker News (https://news.ycombinator.com) se aaj ke top 10 posts ka title aur l
 
 | Rank | Title | Link |
 |------|-------|------|
-| 1 | Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth | https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html |
-| 2 | NSA advises immediate transition to post-quantum cryptography | https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/ |
-| 3 | What to Make of the NSA Advisory | https://words.filippo.io/nsa-advisory/ |
-| 4 | The end of freelance web development | https://marcarea.com/weblog/2026/11/04/ai-and-me |
-| 5 | The Michigan Left is a clever highway fix for cutting left-turn crashes | https://www.jalopnik.com/2329199/highway-michigan-left-turn-crashes-median-u-turn/ |
-| 6 | Nvidia partners with SpaceX to launch datacenters into space | https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880 |
-| 7 | After a year of tinkering, my factory is finally running smoothly | https://twitter.com/Steve_Yegge/status/2127977854944288923 |
-| 8 | Amber Eye: a Slay the Spire engine approaching top-level play | https://8e9f.github.io/amber_eye/ |
-| 9 | Zig gets improved float parser/formatter | https://codeberg.org/ziglang/zig/pulls/37793 |
-| 10 | Anthropic and OpenAI should release their secret internal models | https://www.dwarkesh.com/p/no-internal-external-gap |
+| 1 | I quit big tech to build with AI | https://drawsolve.com/blog/building-with-ai |
+| 2 | Qwen4-35B-A3B | https://huggingface.co/Qwen/Qwen4-35B-A3B |
+| 3 | Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090 | https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090 |
+| 4 | How far behind are open-weight models? | https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html |
+| 5 | Rex is now available to everyone | https://www.superlogical.com/updates/rex-available-to-everyone |
+| 6 | Post-quantum key exchange in Tailscale v1.106 | https://tailscale.com/blog/pqc-key-exchange |
+| 7 | Cloudflare will be fully post-quantum in 2027 | https://blog.cloudflare.com/project-quantum-leap/ |
+| 8 | MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model | https://github.com/MiniMax-AI/MiniMax-M4 |
+| 9 | Laravel for COBOL | https://github.com/pihedy/laravel-cobol |
+| 10 | Prelude 9B open European model | https://openeurollm.eu/blog/prelude-announcement |
 
 Source: https://news.ycombinator.com
 
@@ -88,7 +88,7 @@ Source: https://news.ycombinator.com
 {
   "status": "success",
   "goal": "Hacker News pe aaj ke top 10 posts ka title aur link nikaalo. CSV file banao.",
-  "answer": "Hacker News (https://news.ycombinator.com) se aaj ke top 10 posts ka title aur link extract kar liya.\n\n**CSV file:** `outputs/hn_top10_posts.csv`\n\n| Rank | Title | Link |\n|------|-------|------|\n| 1 | Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth | https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html |\n| 2 | NSA advises immediate transition to post-quantum cryptography | https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/ |\n| 3 | What to Make of the NSA Advisory | https://words.filippo.io/nsa-advisory/ |\n| 4 | The end of freelance web development | https://marcarea.com/weblog/2026/11/04/ai-and-me |\n| 5 | The Michigan Left is a clever highway fix for cutting left-turn crashes | https://www.jalopnik.com/2329199/highway-michigan-left-turn-crashes-median-u-turn/ |\n| 6 | Nvidia partners with SpaceX to launch datacenters into space | https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880 |\n| 7 | After a year of tinkering, my factory is finally running smoothly | https://twitter.com/Steve_Yegge/status/2127977854944288923 |\n| 8 | Amber Eye: a Slay the Spire engine approaching top-level play | https://8e9f.github.io/amber_eye/ |\n| 9 | Zig gets improved float parser/formatter | https://codeberg.org/ziglang/zig/pulls/37793 |\n| 10 | Anthropic and OpenAI should release their secret internal models | https://www.dwarkesh.com/p/no-internal-external-gap |\n\nSource: https://news.ycombinator.com",
+  "answer": "Hacker News (https://news.ycombinator.com) se aaj ke top 10 posts ka title aur link extract kar liya.\n\n**CSV file:** `outputs/hn_top10_posts.csv`\n\n| Rank | Title | Link |\n|------|-------|------|\n| 1 | I quit big tech to build with AI | https://drawsolve.com/blog/building-with-ai |\n| 2 | Qwen4-35B-A3B | https://huggingface.co/Qwen/Qwen4-35B-A3B |\n| 3 | Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090 | https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090 |\n| 4 | How far behind are open-weight models? | https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html |\n| 5 | Rex is now available to everyone | https://www.superlogical.com/updates/rex-available-to-everyone |\n| 6 | Post-quantum key exchange in Tailscale v1.106 | https://tailscale.com/blog/pqc-key-exchange |\n| 7 | Cloudflare will be fully post-quantum in 2027 | https://blog.cloudflare.com/project-quantum-leap/ |\n| 8 | MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model | https://github.com/MiniMax-AI/MiniMax-M4 |\n| 9 | Laravel for COBOL | https://github.com/pihedy/laravel-cobol |\n| 10 | Prelude 9B open European model | https://openeurollm.eu/blog/prelude-announcement |\n\nSource: https://news.ycombinator.com",
   "data": {},
   "captures": [
     "final-task-951993.jpg",
@@ -98,40 +98,33 @@ Source: https://news.ycombinator.com
     "hn_top10_posts.jpg"
   ],
   "files": [
-    "result-1796044418873.md",
     "result-1796157909567.md",
+    "result-1796262956059.md",
     "result-e899545c.md",
     "sites.csv",
     "user_email_setup.md"
   ],
-  "steps": 16,
+  "steps": 9,
   "score": null,
   "phases": 1
 }
 ```
 
-<details><summary>Work report (17 entries)</summary>
+<details><summary>Work report (10 entries)</summary>
 
-- 01:53:08  Plan:
-1. Open https://hn.algolia.com API to fetch today's top 10 HN posts
-2. Extract rank, title, and link for each of the top 10 posts
-3. Create CSV file at `outputs/hn_top10_posts.csv` with columns: Rank, Title, Link
-4. Verify the CSV file was created successfully with all 10 entries
-- 01:53:17  khol raha hoon — hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=10&
-- 01:53:23  khol raha hoon — hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=10
-- 01:53:27  page ka content padh raha hoon
-- 01:53:33  data nikaal raha hoon — pre
-- 01:53:48  khol raha hoon — news.ycombinator.com/
-- 01:53:51  extract_links
-- 01:54:13  extract_json
-- 01:54:14  FAIL extract_json — ERROR: page.evaluate: SyntaxError: Failed to execute 'querySelectorAll' on 'Docu
-- 01:54:21  extract_json
-- 01:54:53  data nikaal raha hoon — .titleline .titlelink
-- 01:55:19  data nikaal raha hoon — .titleline a
-- 01:55:22  data nikaal raha hoon — .titleline a
-- 01:55:28  data nikaal raha hoon — .titleline a
-- 01:55:40  file bana raha hoon — hn_top10_posts.csv
-- 01:55:51  kaam khatam kar raha hoon
-- 01:55:51  VERIFY Verify: undefined% ✓ poora
+- 04:01:54  Plan:
+1. Open https://news.ycombinator.com in browser
+2. Extract top 10 post titles and URLs from the front page
+3. Create CSV file at outputs/hn_top10_posts.csv with columns: Rank, Title, Link
+4. Verify the CSV file was created successfully
+- 04:01:56  khol raha hoon — news.ycombinator.com
+- 04:02:00  extract_json
+- 04:02:00  FAIL extract_json — ERROR: page.evaluate: SyntaxError: Failed to execute 'querySelectorAll' on 'Docu
+- 04:02:02  extract_links
+- 04:02:03  extract_links
+- 04:02:07  extract_links
+- 04:02:16  file bana raha hoon — hn_top10_posts.csv
+- 04:02:21  kaam khatam kar raha hoon
+- 04:02:21  VERIFY Verify: undefined% ✓ poora
 
 </details>
