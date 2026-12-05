@@ -521,3 +521,16 @@ Hacker News (https://news.ycombinator.com) se aaj ke top 10 posts ka title aur l
 | 2 | Qwen4-35B-A3B | https://huggingface.co/Qwen/Qwen4-35B-A3B |
 | 3 | Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090 | https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090 |
 | 4 | How far behind are open-weight models? | https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models
+
+## 2026-12-05 11:40 — issue #?
+**DONE** Hacker News pe aaj ke top 10 posts ka title aur link nikaalo. CSV file banao.
+Hacker News (https://news.ycombinator.com) se aaj ke top 10 posts ka title aur link extract kar liya.
+
+**CSV file:** `outputs/hn_top10_posts.csv`
+
+| Rank | Title | Link |
+|------|-------|------|
+| 1 | Attention Costs $100k | https://tornikeo.com/your-attention-costs-100k/ |
+| 2 | Google Play Integrity locks out alternative operating systems | https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems |
+| 3 | My second-hand 5G router came with a Tailscale backdoor named after me | https://blog.euhe.eu/posts/second-hand-router-backdoor/ |
+| 4 | California to requ

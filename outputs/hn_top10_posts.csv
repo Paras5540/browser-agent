@@ -1,11 +1,11 @@
 Rank,Title,Link
-1,I quit big tech to build with AI,https://drawsolve.com/blog/building-with-ai
-2,Qwen4-35B-A3B,https://huggingface.co/Qwen/Qwen4-35B-A3B
-3,Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090,https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090
-4,How far behind are open-weight models?,https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html
-5,Rex is now available to everyone,https://www.superlogical.com/updates/rex-available-to-everyone
-6,Post-quantum key exchange in Tailscale v1.106,https://tailscale.com/blog/pqc-key-exchange
-7,Cloudflare will be fully post-quantum in 2027,https://blog.cloudflare.com/project-quantum-leap/
-8,MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model,https://github.com/MiniMax-AI/MiniMax-M4
-9,Laravel for COBOL,https://github.com/pihedy/laravel-cobol
-10,Prelude 9B open European model,https://openeurollm.eu/blog/prelude-announcement
+1,Attention Costs $100k,https://tornikeo.com/your-attention-costs-100k/
+2,Google Play Integrity locks out alternative operating systems,https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems
+3,My second-hand 5G router came with a Tailscale backdoor named after me,https://blog.euhe.eu/posts/second-hand-router-backdoor/
+4,California to require businesses to provide customers with human support,https://calmatters.digitaldemocracy.org/bills/b-29278
+5,My OpenAI Dot made a discovery without me asking,https://echo.ls/dots-cwc/
+6,BetterSPICE is a free, open-source SPICE circuit simulator,https://bspicesim.com/
+7,What broke when I enabled PQC for Git and SSH,https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f
+8,Making cement in seconds just needs a big microwave,https://arstechnica.com/science/2026/12/making-cement-in-seconds-just-needs-a-really-big-microwave/
+9,Did AI rediscover a cryptographic attack NSA had known since 2015?,https://an.dywa.ng/ecc.html
+10,NSA, NIST, and post-quantum cryptography,https://blog.cr.yp.to/20220805-nsa.html

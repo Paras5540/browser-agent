@@ -51,19 +51,19 @@ Hacker News (https://news.ycombinator.com) se aaj ke top 10 posts ka title aur l
 |------|-------|------|
 | 1 | Binance-hacker-1029 –
 
-**Time:** 32s · **Steps:** 9 · **Phases:** 1
+**Time:** 28s · **Steps:** 9 · **Phases:** 1
 
 ---
 
 **Captures** (Files tab me download):
-- [final-task-907044.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/b7883219674f196cf1b4242f0f111976aae5ae3c/outputs/final-task-907044.jpg)
-- [final-task-924660.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/b7883219674f196cf1b4242f0f111976aae5ae3c/outputs/final-task-924660.jpg)
-- [final-task-941185.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/b7883219674f196cf1b4242f0f111976aae5ae3c/outputs/final-task-941185.jpg)
-- [final-task-951993.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/b7883219674f196cf1b4242f0f111976aae5ae3c/outputs/final-task-951993.jpg)
-- [final-task-952556.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/b7883219674f196cf1b4242f0f111976aae5ae3c/outputs/final-task-952556.jpg)
-- [final-task-953089.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/b7883219674f196cf1b4242f0f111976aae5ae3c/outputs/final-task-953089.jpg)
-- [final-task-955033.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/b7883219674f196cf1b4242f0f111976aae5ae3c/outputs/final-task-955033.jpg)
-- [hn_top10_posts.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/b7883219674f196cf1b4242f0f111976aae5ae3c/outputs/hn_top10_posts.jpg)
+- [final-task-907044.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/3cf349abf7130409bfcafd14850bfec5d88bea07/outputs/final-task-907044.jpg)
+- [final-task-924660.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/3cf349abf7130409bfcafd14850bfec5d88bea07/outputs/final-task-924660.jpg)
+- [final-task-941185.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/3cf349abf7130409bfcafd14850bfec5d88bea07/outputs/final-task-941185.jpg)
+- [final-task-951993.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/3cf349abf7130409bfcafd14850bfec5d88bea07/outputs/final-task-951993.jpg)
+- [final-task-952556.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/3cf349abf7130409bfcafd14850bfec5d88bea07/outputs/final-task-952556.jpg)
+- [final-task-953089.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/3cf349abf7130409bfcafd14850bfec5d88bea07/outputs/final-task-953089.jpg)
+- [final-task-955033.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/3cf349abf7130409bfcafd14850bfec5d88bea07/outputs/final-task-955033.jpg)
+- [hn_top10_posts.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/3cf349abf7130409bfcafd14850bfec5d88bea07/outputs/hn_top10_posts.jpg)
 
 Hacker News (https://news.ycombinator.com) se aaj ke top 10 posts ka title aur link extract kar liya.
 
@@ -71,16 +71,16 @@ Hacker News (https://news.ycombinator.com) se aaj ke top 10 posts ka title aur l
 
 | Rank | Title | Link |
 |------|-------|------|
-| 1 | I quit big tech to build with AI | https://drawsolve.com/blog/building-with-ai |
-| 2 | Qwen4-35B-A3B | https://huggingface.co/Qwen/Qwen4-35B-A3B |
-| 3 | Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090 | https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090 |
-| 4 | How far behind are open-weight models? | https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html |
-| 5 | Rex is now available to everyone | https://www.superlogical.com/updates/rex-available-to-everyone |
-| 6 | Post-quantum key exchange in Tailscale v1.106 | https://tailscale.com/blog/pqc-key-exchange |
-| 7 | Cloudflare will be fully post-quantum in 2027 | https://blog.cloudflare.com/project-quantum-leap/ |
-| 8 | MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model | https://github.com/MiniMax-AI/MiniMax-M4 |
-| 9 | Laravel for COBOL | https://github.com/pihedy/laravel-cobol |
-| 10 | Prelude 9B open European model | https://openeurollm.eu/blog/prelude-announcement |
+| 1 | Attention Costs $100k | https://tornikeo.com/your-attention-costs-100k/ |
+| 2 | Google Play Integrity locks out alternative operating systems | https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems |
+| 3 | My second-hand 5G router came with a Tailscale backdoor named after me | https://blog.euhe.eu/posts/second-hand-router-backdoor/ |
+| 4 | California to require businesses to provide customers with human support | https://calmatters.digitaldemocracy.org/bills/b-29278 |
+| 5 | My OpenAI Dot made a discovery without me asking | https://echo.ls/dots-cwc/ |
+| 6 | BetterSPICE is a free, open-source SPICE circuit simulator | https://bspicesim.com/ |
+| 7 | What broke when I enabled PQC for Git and SSH | https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f |
+| 8 | Making cement in seconds just needs a big microwave | https://arstechnica.com/science/2026/12/making-cement-in-seconds-just-needs-a-really-big-microwave/ |
+| 9 | Did AI rediscover a cryptographic attack NSA had known since 2015? | https://an.dywa.ng/ecc.html |
+| 10 | NSA, NIST, and post-quantum cryptography | https://blog.cr.yp.to/20220805-nsa.html |
 
 Source: https://news.ycombinator.com
 
@@ -88,7 +88,7 @@ Source: https://news.ycombinator.com
 {
   "status": "success",
   "goal": "Hacker News pe aaj ke top 10 posts ka title aur link nikaalo. CSV file banao.",
-  "answer": "Hacker News (https://news.ycombinator.com) se aaj ke top 10 posts ka title aur link extract kar liya.\n\n**CSV file:** `outputs/hn_top10_posts.csv`\n\n| Rank | Title | Link |\n|------|-------|------|\n| 1 | I quit big tech to build with AI | https://drawsolve.com/blog/building-with-ai |\n| 2 | Qwen4-35B-A3B | https://huggingface.co/Qwen/Qwen4-35B-A3B |\n| 3 | Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090 | https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090 |\n| 4 | How far behind are open-weight models? | https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html |\n| 5 | Rex is now available to everyone | https://www.superlogical.com/updates/rex-available-to-everyone |\n| 6 | Post-quantum key exchange in Tailscale v1.106 | https://tailscale.com/blog/pqc-key-exchange |\n| 7 | Cloudflare will be fully post-quantum in 2027 | https://blog.cloudflare.com/project-quantum-leap/ |\n| 8 | MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model | https://github.com/MiniMax-AI/MiniMax-M4 |\n| 9 | Laravel for COBOL | https://github.com/pihedy/laravel-cobol |\n| 10 | Prelude 9B open European model | https://openeurollm.eu/blog/prelude-announcement |\n\nSource: https://news.ycombinator.com",
+  "answer": "Hacker News (https://news.ycombinator.com) se aaj ke top 10 posts ka title aur link extract kar liya.\n\n**CSV file:** `outputs/hn_top10_posts.csv`\n\n| Rank | Title | Link |\n|------|-------|------|\n| 1 | Attention Costs $100k | https://tornikeo.com/your-attention-costs-100k/ |\n| 2 | Google Play Integrity locks out alternative operating systems | https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems |\n| 3 | My second-hand 5G router came with a Tailscale backdoor named after me | https://blog.euhe.eu/posts/second-hand-router-backdoor/ |\n| 4 | California to require businesses to provide customers with human support | https://calmatters.digitaldemocracy.org/bills/b-29278 |\n| 5 | My OpenAI Dot made a discovery without me asking | https://echo.ls/dots-cwc/ |\n| 6 | BetterSPICE is a free, open-source SPICE circuit simulator | https://bspicesim.com/ |\n| 7 | What broke when I enabled PQC for Git and SSH | https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f |\n| 8 | Making cement in seconds just needs a big microwave | https://arstechnica.com/science/2026/12/making-cement-in-seconds-just-needs-a-really-big-microwave/ |\n| 9 | Did AI rediscover a cryptographic attack NSA had known since 2015? | https://an.dywa.ng/ecc.html |\n| 10 | NSA, NIST, and post-quantum cryptography | https://blog.cr.yp.to/20220805-nsa.html |\n\nSource: https://news.ycombinator.com",
   "data": {},
   "captures": [
     "final-task-951993.jpg",
@@ -98,8 +98,8 @@ Source: https://news.ycombinator.com
     "hn_top10_posts.jpg"
   ],
   "files": [
-    "result-1796157909567.md",
     "result-1796262956059.md",
+    "result-1796356943913.md",
     "result-e899545c.md",
     "sites.csv",
     "user_email_setup.md"
@@ -112,19 +112,19 @@ Source: https://news.ycombinator.com
 
 <details><summary>Work report (10 entries)</summary>
 
-- 04:01:54  Plan:
+- 11:40:24  Plan:
 1. Open https://news.ycombinator.com in browser
 2. Extract top 10 post titles and URLs from the front page
-3. Create CSV file at outputs/hn_top10_posts.csv with columns: Rank, Title, Link
-4. Verify the CSV file was created successfully
-- 04:01:56  khol raha hoon — news.ycombinator.com
-- 04:02:00  extract_json
-- 04:02:00  FAIL extract_json — ERROR: page.evaluate: SyntaxError: Failed to execute 'querySelectorAll' on 'Docu
-- 04:02:02  extract_links
-- 04:02:03  extract_links
-- 04:02:07  extract_links
-- 04:02:16  file bana raha hoon — hn_top10_posts.csv
-- 04:02:21  kaam khatam kar raha hoon
-- 04:02:21  VERIFY Verify: undefined% ✓ poora
+3. Create CSV file with columns: Rank, Title, Link
+4. Save as outputs/hn_top10_posts.csv
+- 11:40:25  khol raha hoon — news.ycombinator.com
+- 11:40:28  extract_json
+- 11:40:28  FAIL extract_json — ERROR: page.evaluate: SyntaxError: Failed to execute 'querySelectorAll' on 'Docu
+- 11:40:30  extract_links
+- 11:40:31  extract_links
+- 11:40:35  extract_links
+- 11:40:43  file bana raha hoon — hn_top10_posts.csv
+- 11:40:48  kaam khatam kar raha hoon
+- 11:40:48  VERIFY Verify: undefined% ✓ poora
 
 </details>
