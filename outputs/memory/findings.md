@@ -534,3 +534,16 @@ Hacker News (https://news.ycombinator.com) se aaj ke top 10 posts ka title aur l
 | 2 | Google Play Integrity locks out alternative operating systems | https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems |
 | 3 | My second-hand 5G router came with a Tailscale backdoor named after me | https://blog.euhe.eu/posts/second-hand-router-backdoor/ |
 | 4 | California to requ
+
+## 2026-12-06 11:40 — issue #?
+**DONE** Hacker News pe aaj ke top 10 posts ka title aur link nikaalo. CSV file banao.
+Hacker News (https://news.ycombinator.com) se aaj ke top 10 posts ka title aur link extract kar liya.
+
+**CSV file:** `outputs/hn_top10_posts.csv`
+
+| Rank | Title | Link |
+|------|-------|------|
+| 1 | Joint statement from Anthropic and OpenAI on recent advances in cryptography | https://www.anthropic.com/news/joint-statement-cryptography |
+| 2 | The bitter lesson for agent memory | https://hatchery.build/blog/the-bitter-lesson-for-agent-memory |
+| 3 | MAI Transcribe 2.5: The new frontier of speech recognition | https://microsoft.ai/news/mai-transcribe-2-5/ |
+| 4 | I gave Claude a $100 drone an
