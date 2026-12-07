@@ -547,3 +547,12 @@ Hacker News (https://news.ycombinator.com) se aaj ke top 10 posts ka title aur l
 | 2 | The bitter lesson for agent memory | https://hatchery.build/blog/the-bitter-lesson-for-agent-memory |
 | 3 | MAI Transcribe 2.5: The new frontier of speech recognition | https://microsoft.ai/news/mai-transcribe-2-5/ |
 | 4 | I gave Claude a $100 drone an
+
+## 2026-12-07 13:27 — issue #?
+**INCOMPLETE** Hacker News pe aaj ke top 10 posts ka title aur link nikaalo. CSV file banao.
+## ❌ Agent fail ho gaya
+
+```
+meta/llama-3.3-70b-instruct 410: {"type":"about:blank","title":"Gone","status":410,"detail":"The model 'meta/llama-3.3-70b-instruct' has reached its end of life on 2026-08-26T09:00:00Z and is no longer available."}
+
+```
