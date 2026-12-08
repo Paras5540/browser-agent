@@ -51,19 +51,19 @@ Hacker News (https://news.ycombinator.com) se aaj ke top 10 posts ka title aur l
 |------|-------|------|
 | 1 | Binance-hacker-1029 –
 
-**Time:** 31m 11s · **Steps:** 8
+**Time:** 20s · **Steps:** 3
 
 ---
 
 **Captures** (Files tab me download):
-- [final-task-907044.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/f4fe8008794597cbd8811910d429d84adb890b02/outputs/final-task-907044.jpg)
-- [final-task-924660.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/f4fe8008794597cbd8811910d429d84adb890b02/outputs/final-task-924660.jpg)
-- [final-task-941185.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/f4fe8008794597cbd8811910d429d84adb890b02/outputs/final-task-941185.jpg)
-- [final-task-951993.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/f4fe8008794597cbd8811910d429d84adb890b02/outputs/final-task-951993.jpg)
-- [final-task-952556.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/f4fe8008794597cbd8811910d429d84adb890b02/outputs/final-task-952556.jpg)
-- [final-task-953089.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/f4fe8008794597cbd8811910d429d84adb890b02/outputs/final-task-953089.jpg)
-- [final-task-955033.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/f4fe8008794597cbd8811910d429d84adb890b02/outputs/final-task-955033.jpg)
-- [hn_top10_posts.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/f4fe8008794597cbd8811910d429d84adb890b02/outputs/hn_top10_posts.jpg)
+- [final-task-907044.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/a5e293cae163080e66823ee3a876ab01872917d6/outputs/final-task-907044.jpg)
+- [final-task-924660.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/a5e293cae163080e66823ee3a876ab01872917d6/outputs/final-task-924660.jpg)
+- [final-task-941185.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/a5e293cae163080e66823ee3a876ab01872917d6/outputs/final-task-941185.jpg)
+- [final-task-951993.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/a5e293cae163080e66823ee3a876ab01872917d6/outputs/final-task-951993.jpg)
+- [final-task-952556.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/a5e293cae163080e66823ee3a876ab01872917d6/outputs/final-task-952556.jpg)
+- [final-task-953089.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/a5e293cae163080e66823ee3a876ab01872917d6/outputs/final-task-953089.jpg)
+- [final-task-955033.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/a5e293cae163080e66823ee3a876ab01872917d6/outputs/final-task-955033.jpg)
+- [hn_top10_posts.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/a5e293cae163080e66823ee3a876ab01872917d6/outputs/hn_top10_posts.jpg)
 
 ## ❌ Agent fail ho gaya
 
@@ -86,33 +86,28 @@ meta/llama-3.3-70b-instruct 410: {"type":"about:blank","title":"Gone","status":4
     "hn_top10_posts.jpg"
   ],
   "files": [
-    "result-1796470850348.md",
     "result-1796557202487.md",
+    "result-1796650041584.md",
     "result-e899545c.md",
     "sites.csv",
     "user_email_setup.md"
   ],
-  "steps": 8,
+  "steps": 3,
   "score": null,
   "phases": null
 }
 ```
 
-<details><summary>Work report (10 entries)</summary>
+<details><summary>Work report (3 entries)</summary>
 
-- 12:56:14  Plan:
-1. Open https://news.ycombinator.com in browser
-2. Extract top 10 post titles and URLs from the front page
-3. Create CSV file with columns: Rank, Title, Link
-4. Save as outputs/hn_top10_posts.csv
-- 12:56:17  khol raha hoon — news.ycombinator.com
-- 12:56:24  extract_json
-- 12:56:24  FAIL extract_json — ERROR: page.evaluate: SyntaxError: Failed to execute 'querySelectorAll' on 'Docu
-- 12:56:27  extract_json
-- 12:56:28  FAIL extract_json — ERROR: page.evaluate: SyntaxError: Failed to execute 'querySelectorAll' on 'Docu
-- 12:56:31  extract_links
-- 12:56:34  extract_links
-- 12:56:43  extract_links
-- 13:27:13  --- dahl limit — 70s baad wapas, ab agla model
+- 14:05:11  Plan:
+1. Open https://news.ycombinator.com/  
+2. Locate the first 10 post rows in the table (class="athing")  
+3. For each row, extract the title text and the href from the <a> tag inside the title column  
+4. Store each record as a dictionary with keys Rank, Title, Link (Rank 1‑10)  
+5. Write the list of dictionaries to `outputs/hn_top10_posts.csv` with headers Rank, Title, Link  
+6. Verify the CSV file contains 10 rows and each link is a valid URL.
+- 14:05:14  extract_json
+- 14:05:14  --- groq limit — 70s baad wapas, ab agla model
 
 </details>
