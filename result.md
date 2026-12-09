@@ -51,19 +51,19 @@ Hacker News (https://news.ycombinator.com) se aaj ke top 10 posts ka title aur l
 |------|-------|------|
 | 1 | Binance-hacker-1029 –
 
-**Time:** 20s · **Steps:** 3
+**Time:** 32s · **Steps:** 6
 
 ---
 
 **Captures** (Files tab me download):
-- [final-task-907044.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/a5e293cae163080e66823ee3a876ab01872917d6/outputs/final-task-907044.jpg)
-- [final-task-924660.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/a5e293cae163080e66823ee3a876ab01872917d6/outputs/final-task-924660.jpg)
-- [final-task-941185.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/a5e293cae163080e66823ee3a876ab01872917d6/outputs/final-task-941185.jpg)
-- [final-task-951993.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/a5e293cae163080e66823ee3a876ab01872917d6/outputs/final-task-951993.jpg)
-- [final-task-952556.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/a5e293cae163080e66823ee3a876ab01872917d6/outputs/final-task-952556.jpg)
-- [final-task-953089.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/a5e293cae163080e66823ee3a876ab01872917d6/outputs/final-task-953089.jpg)
-- [final-task-955033.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/a5e293cae163080e66823ee3a876ab01872917d6/outputs/final-task-955033.jpg)
-- [hn_top10_posts.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/a5e293cae163080e66823ee3a876ab01872917d6/outputs/hn_top10_posts.jpg)
+- [final-task-907044.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/607718aa524f46cd3fea6db29c4e28d5a0c21db4/outputs/final-task-907044.jpg)
+- [final-task-924660.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/607718aa524f46cd3fea6db29c4e28d5a0c21db4/outputs/final-task-924660.jpg)
+- [final-task-941185.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/607718aa524f46cd3fea6db29c4e28d5a0c21db4/outputs/final-task-941185.jpg)
+- [final-task-951993.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/607718aa524f46cd3fea6db29c4e28d5a0c21db4/outputs/final-task-951993.jpg)
+- [final-task-952556.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/607718aa524f46cd3fea6db29c4e28d5a0c21db4/outputs/final-task-952556.jpg)
+- [final-task-953089.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/607718aa524f46cd3fea6db29c4e28d5a0c21db4/outputs/final-task-953089.jpg)
+- [final-task-955033.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/607718aa524f46cd3fea6db29c4e28d5a0c21db4/outputs/final-task-955033.jpg)
+- [hn_top10_posts.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/607718aa524f46cd3fea6db29c4e28d5a0c21db4/outputs/hn_top10_posts.jpg)
 
 ## ❌ Agent fail ho gaya
 
@@ -86,28 +86,31 @@ meta/llama-3.3-70b-instruct 410: {"type":"about:blank","title":"Gone","status":4
     "hn_top10_posts.jpg"
   ],
   "files": [
-    "result-1796557202487.md",
     "result-1796650041584.md",
+    "result-1796738729190.md",
     "result-e899545c.md",
     "sites.csv",
     "user_email_setup.md"
   ],
-  "steps": 3,
+  "steps": 6,
   "score": null,
   "phases": null
 }
 ```
 
-<details><summary>Work report (3 entries)</summary>
+<details><summary>Work report (6 entries)</summary>
 
-- 14:05:11  Plan:
-1. Open https://news.ycombinator.com/  
-2. Locate the first 10 post rows in the table (class="athing")  
-3. For each row, extract the title text and the href from the <a> tag inside the title column  
-4. Store each record as a dictionary with keys Rank, Title, Link (Rank 1‑10)  
-5. Write the list of dictionaries to `outputs/hn_top10_posts.csv` with headers Rank, Title, Link  
-6. Verify the CSV file contains 10 rows and each link is a valid URL.
-- 14:05:14  extract_json
-- 14:05:14  --- groq limit — 70s baad wapas, ab agla model
+- 16:12:17  Plan:
+1. Open Hacker News at news.ycombinator.com
+2. Extract top 10 post titles and URLs from the front page
+3. Create CSV file at outputs/hn_top10_posts.csv
+4. Format with columns: Rank, Title, Link
+5. Save the file
+6. Verify the CSV was created correctly
+- 16:12:21  khol raha hoon — news.ycombinator.com
+- 16:12:22  --- dahl limit — 70s baad wapas, ab agla model
+- 16:12:22  --- Provider switch: dahl → groq (memory carry)
+- 16:12:22  extract_json
+- 16:12:23  --- groq limit — 70s baad wapas, ab agla model
 
 </details>
