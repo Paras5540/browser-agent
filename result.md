@@ -51,19 +51,19 @@ Hacker News (https://news.ycombinator.com) se aaj ke top 10 posts ka title aur l
 |------|-------|------|
 | 1 | Binance-hacker-1029 –
 
-**Time:** 32s · **Steps:** 6
+**Time:** 23s · **Steps:** 3
 
 ---
 
 **Captures** (Files tab me download):
-- [final-task-907044.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/607718aa524f46cd3fea6db29c4e28d5a0c21db4/outputs/final-task-907044.jpg)
-- [final-task-924660.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/607718aa524f46cd3fea6db29c4e28d5a0c21db4/outputs/final-task-924660.jpg)
-- [final-task-941185.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/607718aa524f46cd3fea6db29c4e28d5a0c21db4/outputs/final-task-941185.jpg)
-- [final-task-951993.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/607718aa524f46cd3fea6db29c4e28d5a0c21db4/outputs/final-task-951993.jpg)
-- [final-task-952556.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/607718aa524f46cd3fea6db29c4e28d5a0c21db4/outputs/final-task-952556.jpg)
-- [final-task-953089.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/607718aa524f46cd3fea6db29c4e28d5a0c21db4/outputs/final-task-953089.jpg)
-- [final-task-955033.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/607718aa524f46cd3fea6db29c4e28d5a0c21db4/outputs/final-task-955033.jpg)
-- [hn_top10_posts.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/607718aa524f46cd3fea6db29c4e28d5a0c21db4/outputs/hn_top10_posts.jpg)
+- [final-task-907044.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/3d0d40c26785e3305bb4836897c6525866ffa38a/outputs/final-task-907044.jpg)
+- [final-task-924660.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/3d0d40c26785e3305bb4836897c6525866ffa38a/outputs/final-task-924660.jpg)
+- [final-task-941185.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/3d0d40c26785e3305bb4836897c6525866ffa38a/outputs/final-task-941185.jpg)
+- [final-task-951993.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/3d0d40c26785e3305bb4836897c6525866ffa38a/outputs/final-task-951993.jpg)
+- [final-task-952556.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/3d0d40c26785e3305bb4836897c6525866ffa38a/outputs/final-task-952556.jpg)
+- [final-task-953089.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/3d0d40c26785e3305bb4836897c6525866ffa38a/outputs/final-task-953089.jpg)
+- [final-task-955033.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/3d0d40c26785e3305bb4836897c6525866ffa38a/outputs/final-task-955033.jpg)
+- [hn_top10_posts.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/3d0d40c26785e3305bb4836897c6525866ffa38a/outputs/hn_top10_posts.jpg)
 
 ## ❌ Agent fail ho gaya
 
@@ -86,31 +86,28 @@ meta/llama-3.3-70b-instruct 410: {"type":"about:blank","title":"Gone","status":4
     "hn_top10_posts.jpg"
   ],
   "files": [
-    "result-1796650041584.md",
     "result-1796738729190.md",
+    "result-1796832758739.md",
     "result-e899545c.md",
     "sites.csv",
     "user_email_setup.md"
   ],
-  "steps": 6,
+  "steps": 3,
   "score": null,
   "phases": null
 }
 ```
 
-<details><summary>Work report (6 entries)</summary>
+<details><summary>Work report (3 entries)</summary>
 
-- 16:12:17  Plan:
-1. Open Hacker News at news.ycombinator.com
-2. Extract top 10 post titles and URLs from the front page
-3. Create CSV file at outputs/hn_top10_posts.csv
-4. Format with columns: Rank, Title, Link
-5. Save the file
-6. Verify the CSV was created correctly
-- 16:12:21  khol raha hoon — news.ycombinator.com
-- 16:12:22  --- dahl limit — 70s baad wapas, ab agla model
-- 16:12:22  --- Provider switch: dahl → groq (memory carry)
-- 16:12:22  extract_json
-- 16:12:23  --- groq limit — 70s baad wapas, ab agla model
+- 17:53:25  Plan:
+1. open https://news.ycombinator.com/  
+2. locate the first 10 post rows in the table  
+3. for each row, extract the title text and the href link  
+4. create a CSV with headers Rank, Title, Link  
+5. write each extracted post as a row with its rank number  
+6. save the file to outputs/hn_top10_posts.csv
+- 17:53:28  khol raha hoon — news.ycombinator.com/
+- 17:53:29  --- groq limit — 70s baad wapas, ab agla model
 
 </details>
