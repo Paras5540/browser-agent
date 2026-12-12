@@ -51,19 +51,19 @@ Hacker News (https://news.ycombinator.com) se aaj ke top 10 posts ka title aur l
 |------|-------|------|
 | 1 | Binance-hacker-1029 –
 
-**Time:** 4m 26s · **Steps:** 3
+**Time:** 18s · **Steps:** 3
 
 ---
 
 **Captures** (Files tab me download):
-- [final-task-907044.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/eff76bcd0ab4134362b06d4a1155f0fa9582bc46/outputs/final-task-907044.jpg)
-- [final-task-924660.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/eff76bcd0ab4134362b06d4a1155f0fa9582bc46/outputs/final-task-924660.jpg)
-- [final-task-941185.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/eff76bcd0ab4134362b06d4a1155f0fa9582bc46/outputs/final-task-941185.jpg)
-- [final-task-951993.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/eff76bcd0ab4134362b06d4a1155f0fa9582bc46/outputs/final-task-951993.jpg)
-- [final-task-952556.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/eff76bcd0ab4134362b06d4a1155f0fa9582bc46/outputs/final-task-952556.jpg)
-- [final-task-953089.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/eff76bcd0ab4134362b06d4a1155f0fa9582bc46/outputs/final-task-953089.jpg)
-- [final-task-955033.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/eff76bcd0ab4134362b06d4a1155f0fa9582bc46/outputs/final-task-955033.jpg)
-- [hn_top10_posts.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/eff76bcd0ab4134362b06d4a1155f0fa9582bc46/outputs/hn_top10_posts.jpg)
+- [final-task-907044.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/af47bb550ea56772bb7a371fb8c9f48805c8a45e/outputs/final-task-907044.jpg)
+- [final-task-924660.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/af47bb550ea56772bb7a371fb8c9f48805c8a45e/outputs/final-task-924660.jpg)
+- [final-task-941185.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/af47bb550ea56772bb7a371fb8c9f48805c8a45e/outputs/final-task-941185.jpg)
+- [final-task-951993.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/af47bb550ea56772bb7a371fb8c9f48805c8a45e/outputs/final-task-951993.jpg)
+- [final-task-952556.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/af47bb550ea56772bb7a371fb8c9f48805c8a45e/outputs/final-task-952556.jpg)
+- [final-task-953089.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/af47bb550ea56772bb7a371fb8c9f48805c8a45e/outputs/final-task-953089.jpg)
+- [final-task-955033.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/af47bb550ea56772bb7a371fb8c9f48805c8a45e/outputs/final-task-955033.jpg)
+- [hn_top10_posts.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/af47bb550ea56772bb7a371fb8c9f48805c8a45e/outputs/hn_top10_posts.jpg)
 
 ## ❌ Agent fail ho gaya
 
@@ -86,8 +86,8 @@ meta/llama-3.3-70b-instruct 410: {"type":"about:blank","title":"Gone","status":4
     "hn_top10_posts.jpg"
   ],
   "files": [
-    "result-1796832758739.md",
     "result-1796925226779.md",
+    "result-1797016634408.md",
     "result-e899545c.md",
     "sites.csv",
     "user_email_setup.md"
@@ -100,13 +100,13 @@ meta/llama-3.3-70b-instruct 410: {"type":"about:blank","title":"Gone","status":4
 
 <details><summary>Work report (3 entries)</summary>
 
-- 19:12:55  Plan:
-1. Access Hacker News Algolia API (hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=10)
-2. Parse JSON response to extract title and url for top 10 posts
-3. Create CSV file with columns: Rank, Title, Link
-4. Save to outputs/hn_top10_posts.csv
-5. Verify file contents are correct
-- 19:16:57  khol raha hoon — hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=10
-- 19:16:58  --- groq limit — 70s baad wapas, ab agla model
+- 17:54:04  Plan:
+1. Open https://news.ycombinator.com and load the front page.  
+2. Locate the first 10 `<tr class="athing">` rows and extract each post’s title text and the `<a>` href link.  
+3. Store each record as a dictionary with keys `Rank`, `Title`, `Link`.  
+4. Write the list of dictionaries to `outputs/hn_top10_posts.csv` with columns Rank, Title, Link.  
+5. Verify the CSV by opening it and checking that all 10 rows contain non‑empty Title and Link fields.
+- 17:54:05  extract_json
+- 17:54:05  --- groq limit — 70s baad wapas, ab agla model
 
 </details>
