@@ -1,4 +1,4 @@
-# Task result — INCOMPLETE
+# Task result — SUCCESS
 
 **Goal:** Hacker News pe aaj ke top 10 posts ka title aur link nikaalo. CSV file banao.
 
@@ -51,32 +51,44 @@ Hacker News (https://news.ycombinator.com) se aaj ke top 10 posts ka title aur l
 |------|-------|------|
 | 1 | Binance-hacker-1029 –
 
-**Time:** 18s · **Steps:** 3
+**Time:** 2m 16s · **Steps:** 8 · **Phases:** 1
 
 ---
 
 **Captures** (Files tab me download):
-- [final-task-907044.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/82c2c546e1216c8f4acbeed25ff13482475a1f55/outputs/final-task-907044.jpg)
-- [final-task-924660.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/82c2c546e1216c8f4acbeed25ff13482475a1f55/outputs/final-task-924660.jpg)
-- [final-task-941185.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/82c2c546e1216c8f4acbeed25ff13482475a1f55/outputs/final-task-941185.jpg)
-- [final-task-951993.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/82c2c546e1216c8f4acbeed25ff13482475a1f55/outputs/final-task-951993.jpg)
-- [final-task-952556.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/82c2c546e1216c8f4acbeed25ff13482475a1f55/outputs/final-task-952556.jpg)
-- [final-task-953089.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/82c2c546e1216c8f4acbeed25ff13482475a1f55/outputs/final-task-953089.jpg)
-- [final-task-955033.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/82c2c546e1216c8f4acbeed25ff13482475a1f55/outputs/final-task-955033.jpg)
-- [hn_top10_posts.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/82c2c546e1216c8f4acbeed25ff13482475a1f55/outputs/hn_top10_posts.jpg)
+- [final-task-907044.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/6c017519249042ef0709c7cba5042c2db5226c40/outputs/final-task-907044.jpg)
+- [final-task-924660.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/6c017519249042ef0709c7cba5042c2db5226c40/outputs/final-task-924660.jpg)
+- [final-task-941185.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/6c017519249042ef0709c7cba5042c2db5226c40/outputs/final-task-941185.jpg)
+- [final-task-951993.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/6c017519249042ef0709c7cba5042c2db5226c40/outputs/final-task-951993.jpg)
+- [final-task-952556.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/6c017519249042ef0709c7cba5042c2db5226c40/outputs/final-task-952556.jpg)
+- [final-task-953089.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/6c017519249042ef0709c7cba5042c2db5226c40/outputs/final-task-953089.jpg)
+- [final-task-955033.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/6c017519249042ef0709c7cba5042c2db5226c40/outputs/final-task-955033.jpg)
+- [hn_top10_posts.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/6c017519249042ef0709c7cba5042c2db5226c40/outputs/hn_top10_posts.jpg)
 
-## ❌ Agent fail ho gaya
+Hacker News ke aaj ke top 10 posts ka data extract kar liya using Algolia API.
 
-```
-meta/llama-3.3-70b-instruct 410: {"type":"about:blank","title":"Gone","status":410,"detail":"The model 'meta/llama-3.3-70b-instruct' has reached its end of life on 2026-08-26T09:00:00Z and is no longer available."}
+**CSV file:** `outputs/hn_top10_posts.csv`
 
-```
+| Rank | Title | Link |
+|------|-------|------|
+| 1 | GitHub Sponsors is still not paying thousands of dollars to open source devs | https://tadhglewis.dev/github-sponsors-not-paid/ |
+| 2 | DeepSeek-v4.1-Flash-1214 | https://api-docs.deepseek.com/zh-cn/updates/ |
+| 3 | Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log | https://github.com/google-antigravity/antigravity-cli/issues/1641 |
+| 4 | HashiCorp HCP Terraform is still down after the weekend | https://status.hashicorp.com |
+| 5 | Ask HN: How do you deal with AI anxiety? | (Ask HN post - no external URL) |
+| 6 | Service Degradation on Microsoft 365 | https://status.cloud.microsoft/#2026-12-14 |
+| 7 | Algorithmic Wage Experiments Destabilize Nursing | https://ainowinstitute.org/publications/research/same-gig-different-pay |
+| 8 | Permission received from Arm to keep running this site | https://arm.jonpalmisc.com/?date=20261214 |
+| 9 | Tell Congress: No ID Checks for Open Models – OSAI Defense | https://osaidefense.org/campaigns/stop-the-trace-act/ |
+| 10 | GPUI Kit 1.0 | https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0 |
+
+**Source:** https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=10
 
 ```json
 {
-  "status": "incomplete",
+  "status": "success",
   "goal": "Hacker News pe aaj ke top 10 posts ka title aur link nikaalo. CSV file banao.",
-  "answer": "## ❌ Agent fail ho gaya\n\n```\nmeta/llama-3.3-70b-instruct 410: {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"The model 'meta/llama-3.3-70b-instruct' has reached its end of life on 2026-08-26T09:00:00Z and is no longer available.\"}\n\n```",
+  "answer": "Hacker News ke aaj ke top 10 posts ka data extract kar liya using Algolia API.\n\n**CSV file:** `outputs/hn_top10_posts.csv`\n\n| Rank | Title | Link |\n|------|-------|------|\n| 1 | GitHub Sponsors is still not paying thousands of dollars to open source devs | https://tadhglewis.dev/github-sponsors-not-paid/ |\n| 2 | DeepSeek-v4.1-Flash-1214 | https://api-docs.deepseek.com/zh-cn/updates/ |\n| 3 | Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log | https://github.com/google-antigravity/antigravity-cli/issues/1641 |\n| 4 | HashiCorp HCP Terraform is still down after the weekend | https://status.hashicorp.com |\n| 5 | Ask HN: How do you deal with AI anxiety? | (Ask HN post - no external URL) |\n| 6 | Service Degradation on Microsoft 365 | https://status.cloud.microsoft/#2026-12-14 |\n| 7 | Algorithmic Wage Experiments Destabilize Nursing | https://ainowinstitute.org/publications/research/same-gig-different-pay |\n| 8 | Permission received from Arm to keep running this site | https://arm.jonpalmisc.com/?date=20261214 |\n| 9 | Tell Congress: No ID Checks for Open Models – OSAI Defense | https://osaidefense.org/campaigns/stop-the-trace-act/ |\n| 10 | GPUI Kit 1.0 | https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0 |\n\n**Source:** https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=10",
   "data": {},
   "captures": [
     "final-task-951993.jpg",
@@ -86,28 +98,31 @@ meta/llama-3.3-70b-instruct 410: {"type":"about:blank","title":"Gone","status":4
     "hn_top10_posts.jpg"
   ],
   "files": [
-    "result-1797016634408.md",
     "result-1797098061328.md",
+    "result-1797182053493.md",
     "result-e899545c.md",
     "sites.csv",
     "user_email_setup.md"
   ],
-  "steps": 3,
+  "steps": 8,
   "score": null,
-  "phases": null
+  "phases": 1
 }
 ```
 
-<details><summary>Work report (3 entries)</summary>
+<details><summary>Work report (8 entries)</summary>
 
-- 17:13:56  Plan:
-1. Open https://news.ycombinator.com in the browser.  
-2. Locate the first 10 `<tr class="athing">` rows and extract each post's title text and the `<a>` href.  
-3. Store the extracted data in a list of dictionaries with keys `Rank`, `Title`, `Link`.  
-4. Create a CSV writer and write a header row `Rank,Title,Link`.  
-5. Iterate over the list, writing each row to `outputs/hn_top10_posts.csv`.  
-6. Verify the CSV file exists and contains 10 rows with correct data.
-- 17:13:56  khol raha hoon — news.ycombinator.com
-- 17:13:59  --- groq limit — 70s baad wapas, ab agla model
+- 18:50:22  Plan:
+1. Open https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=10
+2. Parse JSON response to extract title and url for each of 10 posts
+3. Create CSV file at outputs/hn_top10_posts.csv with columns: Rank, Title, Link
+4. Verify CSV has 10 rows of data plus header
+- 18:50:27  khol raha hoon — hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=10
+- 18:50:55  page ka content padh raha hoon
+- 18:51:10  khol raha hoon — hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=10&
+- 18:51:18  page ka content padh raha hoon
+- 18:51:45  file bana raha hoon — hn_top10_posts.csv
+- 18:52:03  kaam khatam kar raha hoon
+- 18:52:03  VERIFY Verify: undefined% ✓ poora
 
 </details>
