@@ -51,44 +51,42 @@ Hacker News (https://news.ycombinator.com) se aaj ke top 10 posts ka title aur l
 |------|-------|------|
 | 1 | Binance-hacker-1029 –
 
-**Time:** 2m 16s · **Steps:** 8 · **Phases:** 1
+**Time:** 13m 18s · **Steps:** 11 · **Phases:** 1
 
 ---
 
 **Captures** (Files tab me download):
-- [final-task-907044.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/6c017519249042ef0709c7cba5042c2db5226c40/outputs/final-task-907044.jpg)
-- [final-task-924660.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/6c017519249042ef0709c7cba5042c2db5226c40/outputs/final-task-924660.jpg)
-- [final-task-941185.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/6c017519249042ef0709c7cba5042c2db5226c40/outputs/final-task-941185.jpg)
-- [final-task-951993.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/6c017519249042ef0709c7cba5042c2db5226c40/outputs/final-task-951993.jpg)
-- [final-task-952556.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/6c017519249042ef0709c7cba5042c2db5226c40/outputs/final-task-952556.jpg)
-- [final-task-953089.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/6c017519249042ef0709c7cba5042c2db5226c40/outputs/final-task-953089.jpg)
-- [final-task-955033.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/6c017519249042ef0709c7cba5042c2db5226c40/outputs/final-task-955033.jpg)
-- [hn_top10_posts.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/6c017519249042ef0709c7cba5042c2db5226c40/outputs/hn_top10_posts.jpg)
+- [final-task-907044.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/b6f43d57ee3380b3b467ee630923c8b7682d98a0/outputs/final-task-907044.jpg)
+- [final-task-924660.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/b6f43d57ee3380b3b467ee630923c8b7682d98a0/outputs/final-task-924660.jpg)
+- [final-task-941185.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/b6f43d57ee3380b3b467ee630923c8b7682d98a0/outputs/final-task-941185.jpg)
+- [final-task-951993.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/b6f43d57ee3380b3b467ee630923c8b7682d98a0/outputs/final-task-951993.jpg)
+- [final-task-952556.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/b6f43d57ee3380b3b467ee630923c8b7682d98a0/outputs/final-task-952556.jpg)
+- [final-task-953089.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/b6f43d57ee3380b3b467ee630923c8b7682d98a0/outputs/final-task-953089.jpg)
+- [final-task-955033.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/b6f43d57ee3380b3b467ee630923c8b7682d98a0/outputs/final-task-955033.jpg)
+- [hn_top10_posts.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/b6f43d57ee3380b3b467ee630923c8b7682d98a0/outputs/hn_top10_posts.jpg)
 
-Hacker News ke aaj ke top 10 posts ka data extract kar liya using Algolia API.
+Hacker News (https://news.ycombinator.com) se aaj ke top 10 posts ka title aur link extract kar liya.
 
 **CSV file:** `outputs/hn_top10_posts.csv`
 
 | Rank | Title | Link |
 |------|-------|------|
-| 1 | GitHub Sponsors is still not paying thousands of dollars to open source devs | https://tadhglewis.dev/github-sponsors-not-paid/ |
-| 2 | DeepSeek-v4.1-Flash-1214 | https://api-docs.deepseek.com/zh-cn/updates/ |
-| 3 | Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log | https://github.com/google-antigravity/antigravity-cli/issues/1641 |
-| 4 | HashiCorp HCP Terraform is still down after the weekend | https://status.hashicorp.com |
-| 5 | Ask HN: How do you deal with AI anxiety? | (Ask HN post - no external URL) |
-| 6 | Service Degradation on Microsoft 365 | https://status.cloud.microsoft/#2026-12-14 |
-| 7 | Algorithmic Wage Experiments Destabilize Nursing | https://ainowinstitute.org/publications/research/same-gig-different-pay |
-| 8 | Permission received from Arm to keep running this site | https://arm.jonpalmisc.com/?date=20261214 |
-| 9 | Tell Congress: No ID Checks for Open Models – OSAI Defense | https://osaidefense.org/campaigns/stop-the-trace-act/ |
-| 10 | GPUI Kit 1.0 | https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0 |
-
-**Source:** https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=10
+| 1 | Researcher releases iOS zero-day after no response from Apple | https://github.com/lostfnm/hotd0g |
+| 2 | CVS's Mandatory Prescription App Trains AI/sells ads based on your health info | https://www.health100.com/phr_privacy_policy |
+| 3 | OpenPilot 1.0 | https://blog.comma.ai/openpilot1.0/ |
+| 4 | Show HN: Dedalus Machines – Putting the E back in EC2 | https://news.ycombinator.com/item?id=50905886 |
+| 5 | Ask HN: How do I stop getting dumber | https://news.ycombinator.com/item?id=50906074 |
+| 6 | Fibmalloc, the new fastest general-purpose memory allocator | https://github.com/rfgplk/fibmalloc |
+| 7 | Go Contributions in the LLM Era | https://go.dev/blog/llm-era |
+| 8 | The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB | https://jo3-l.dev/posts/chonky-sdk/ |
+| 9 | ZRuby: A Ruby Implementation in Zig | https://github.com/tenderlove/zruby |
+| 10 | Lyria 4: Evolving music generation into co-production | https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/ |
 
 ```json
 {
   "status": "success",
   "goal": "Hacker News pe aaj ke top 10 posts ka title aur link nikaalo. CSV file banao.",
-  "answer": "Hacker News ke aaj ke top 10 posts ka data extract kar liya using Algolia API.\n\n**CSV file:** `outputs/hn_top10_posts.csv`\n\n| Rank | Title | Link |\n|------|-------|------|\n| 1 | GitHub Sponsors is still not paying thousands of dollars to open source devs | https://tadhglewis.dev/github-sponsors-not-paid/ |\n| 2 | DeepSeek-v4.1-Flash-1214 | https://api-docs.deepseek.com/zh-cn/updates/ |\n| 3 | Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log | https://github.com/google-antigravity/antigravity-cli/issues/1641 |\n| 4 | HashiCorp HCP Terraform is still down after the weekend | https://status.hashicorp.com |\n| 5 | Ask HN: How do you deal with AI anxiety? | (Ask HN post - no external URL) |\n| 6 | Service Degradation on Microsoft 365 | https://status.cloud.microsoft/#2026-12-14 |\n| 7 | Algorithmic Wage Experiments Destabilize Nursing | https://ainowinstitute.org/publications/research/same-gig-different-pay |\n| 8 | Permission received from Arm to keep running this site | https://arm.jonpalmisc.com/?date=20261214 |\n| 9 | Tell Congress: No ID Checks for Open Models – OSAI Defense | https://osaidefense.org/campaigns/stop-the-trace-act/ |\n| 10 | GPUI Kit 1.0 | https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0 |\n\n**Source:** https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=10",
+  "answer": "Hacker News (https://news.ycombinator.com) se aaj ke top 10 posts ka title aur link extract kar liya.\n\n**CSV file:** `outputs/hn_top10_posts.csv`\n\n| Rank | Title | Link |\n|------|-------|------|\n| 1 | Researcher releases iOS zero-day after no response from Apple | https://github.com/lostfnm/hotd0g |\n| 2 | CVS's Mandatory Prescription App Trains AI/sells ads based on your health info | https://www.health100.com/phr_privacy_policy |\n| 3 | OpenPilot 1.0 | https://blog.comma.ai/openpilot1.0/ |\n| 4 | Show HN: Dedalus Machines – Putting the E back in EC2 | https://news.ycombinator.com/item?id=50905886 |\n| 5 | Ask HN: How do I stop getting dumber | https://news.ycombinator.com/item?id=50906074 |\n| 6 | Fibmalloc, the new fastest general-purpose memory allocator | https://github.com/rfgplk/fibmalloc |\n| 7 | Go Contributions in the LLM Era | https://go.dev/blog/llm-era |\n| 8 | The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB | https://jo3-l.dev/posts/chonky-sdk/ |\n| 9 | ZRuby: A Ruby Implementation in Zig | https://github.com/tenderlove/zruby |\n| 10 | Lyria 4: Evolving music generation into co-production | https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/ |",
   "data": {},
   "captures": [
     "final-task-951993.jpg",
@@ -98,31 +96,36 @@ Hacker News ke aaj ke top 10 posts ka data extract kar liya using Algolia API.
     "hn_top10_posts.jpg"
   ],
   "files": [
-    "result-1797098061328.md",
     "result-1797182053493.md",
+    "result-1797274326588.md",
     "result-e899545c.md",
     "sites.csv",
     "user_email_setup.md"
   ],
-  "steps": 8,
+  "steps": 11,
   "score": null,
   "phases": 1
 }
 ```
 
-<details><summary>Work report (8 entries)</summary>
+<details><summary>Work report (13 entries)</summary>
 
-- 18:50:22  Plan:
-1. Open https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=10
-2. Parse JSON response to extract title and url for each of 10 posts
-3. Create CSV file at outputs/hn_top10_posts.csv with columns: Rank, Title, Link
-4. Verify CSV has 10 rows of data plus header
-- 18:50:27  khol raha hoon — hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=10
-- 18:50:55  page ka content padh raha hoon
-- 18:51:10  khol raha hoon — hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=10&
-- 18:51:18  page ka content padh raha hoon
-- 18:51:45  file bana raha hoon — hn_top10_posts.csv
-- 18:52:03  kaam khatam kar raha hoon
-- 18:52:03  VERIFY Verify: undefined% ✓ poora
+- 22:50:10  Plan:
+1. Open news.ycombinator.com in browser
+2. Extract top 10 post titles and URLs from the front page
+3. Create CSV file with columns: Rank, Title, Link
+4. Save as outputs/hn_top10_posts.csv
+- 22:50:15  khol raha hoon — news.ycombinator.com
+- 22:51:32  extract_json
+- 22:51:32  FAIL extract_json — ERROR: page.evaluate: SyntaxError: Failed to execute 'querySelectorAll' on 'Docu
+- 22:51:38  extract_json
+- 22:51:38  FAIL extract_json — ERROR: page.evaluate: SyntaxError: Failed to execute 'querySelectorAll' on 'Docu
+- 22:52:06  extract_links
+- 22:54:31  file bana raha hoon — hn_top10_posts.csv
+- 22:55:07  extract_links
+- 22:59:14  extract_links
+- 23:03:07  file bana raha hoon — hn_top10_posts.csv
+- 23:03:19  kaam khatam kar raha hoon
+- 23:03:19  VERIFY Verify: undefined% ✓ poora
 
 </details>

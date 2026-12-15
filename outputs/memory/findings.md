@@ -623,3 +623,16 @@ Hacker News ke aaj ke top 10 posts ka data extract kar liya using Algolia API.
 | 2 | DeepSeek-v4.1-Flash-1214 | https://api-docs.deepseek.com/zh-cn/updates/ |
 | 3 | Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log | https://github.com/google-antigravity/antigravity-cli/issues/1641 |
 | 4 | HashiCorp HCP Terraform is still down after the we
+
+## 2026-12-15 23:03 — issue #?
+**DONE** Hacker News pe aaj ke top 10 posts ka title aur link nikaalo. CSV file banao.
+Hacker News (https://news.ycombinator.com) se aaj ke top 10 posts ka title aur link extract kar liya.
+
+**CSV file:** `outputs/hn_top10_posts.csv`
+
+| Rank | Title | Link |
+|------|-------|------|
+| 1 | Researcher releases iOS zero-day after no response from Apple | https://github.com/lostfnm/hotd0g |
+| 2 | CVS's Mandatory Prescription App Trains AI/sells ads based on your health info | https://www.health100.com/phr_privacy_policy |
+| 3 | OpenPilot 1.0 | https://blog.comma.ai/openpilot1.0/ |
+| 4 | Show HN: Dedalus Machines – Putting the E back in EC2 | https://news.ycombinator.com/item?id=509058
