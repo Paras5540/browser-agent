@@ -1,11 +1,11 @@
 Rank,Title,Link
-1,Researcher releases iOS zero-day after no response from Apple,https://github.com/lostfnm/hotd0g
-2,CVS's Mandatory Prescription App Trains AI/sells ads based on your health info,https://www.health100.com/phr_privacy_policy
-3,OpenPilot 1.0,https://blog.comma.ai/openpilot1.0/
-4,Show HN: Dedalus Machines – Putting the E back in EC2,https://news.ycombinator.com/item?id=50905886
-5,Ask HN: How do I stop getting dumber,https://news.ycombinator.com/item?id=50906074
-6,Fibmalloc, the new fastest general-purpose memory allocator,https://github.com/rfgplk/fibmalloc
-7,Go Contributions in the LLM Era,https://go.dev/blog/llm-era
-8,The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB,https://jo3-l.dev/posts/chonky-sdk/
-9,ZRuby: A Ruby Implementation in Zig,https://github.com/tenderlove/zruby
-10,Lyria 4: Evolving music generation into co-production,https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/
+1,Formal Methods Theater,https://buttondown.com/hillelwayne/archive/formal-methods-theater/
+2,Working on Servo and improving the web platform for everyone,https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/
+3,Japan's smartphone act at one year: app fees fall, 4% switched browser or search,https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens
+4,Ask HN: What are your predictions for 2027?,https://news.ycombinator.com/item?id=50977627
+5,Mistral 5 Architecture Notes,https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html
+6,Unexpected goal drift during use of an internal model,https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/
+7,"To Anthropic: ""Not a great way for paying back what you learned from others""",https://twitter.com/arthurmensch/status/2134902728568774739
+8,It took me 13 years to build a successor to Excel VBA,https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor
+9,Yubikey-Agent, Now with Post-Quantum SSH Keys,https://words.filippo.io/yubikey-agent-pqc/
+10,Mixture-of-Loops Transformer,https://arxiv.org/abs/2611.34923
