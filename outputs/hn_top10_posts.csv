@@ -1,11 +1,11 @@
 Rank,Title,Link
-1,Formal Methods Theater,https://buttondown.com/hillelwayne/archive/formal-methods-theater/
-2,Working on Servo and improving the web platform for everyone,https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/
-3,Japan's smartphone act at one year: app fees fall, 4% switched browser or search,https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens
-4,Ask HN: What are your predictions for 2027?,https://news.ycombinator.com/item?id=50977627
-5,Mistral 5 Architecture Notes,https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html
-6,Unexpected goal drift during use of an internal model,https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/
-7,"To Anthropic: ""Not a great way for paying back what you learned from others""",https://twitter.com/arthurmensch/status/2134902728568774739
-8,It took me 13 years to build a successor to Excel VBA,https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor
-9,Yubikey-Agent, Now with Post-Quantum SSH Keys,https://words.filippo.io/yubikey-agent-pqc/
-10,Mixture-of-Loops Transformer,https://arxiv.org/abs/2611.34923
+1,"""I can't give you that tokenizer""",https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1
+2,"Opus 5.6 and Sonnet 5.6",https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6
+3,"Pi Roam",https://pi.dev/roam
+4,"Upload your agent logs to accelerate open-source LLM research",https://commontraces.org/
+5,"DeepSeek prices may be causing Anthropic to influence government regulations",https://mutable.cc/blog/deepseek-is-crushing-anthropic/
+6,"Kimi K3.2 Flash",https://www.kimi.ai/blog/kimi-k3-2-flash
+7,"Claude won't finish an XSS audit on my own website without ""Defense Access""",https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27
+8,"Opus 5.6 blocks any research in number theory and algebraic geometry",https://twitter.com/littmath/status/2135122318204526837
+9,"Google Antigravity on Android and iOS",https://antigravity.google/blog/antigravity-mobile/
+10,"Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",https://simonwillison.net/2026/Dec/21/claude-5-6/
