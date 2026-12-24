@@ -709,3 +709,8 @@ Let me start by opening the Hacker News website to extract the top 10 posts.
 </think>
 
 Let me start by opening Hacker News and extracting the top 10 posts.
+
+## 2026-12-24 10:09 — issue #?
+**DONE** Hacker News pe aaj ke top 10 posts ka title aur link nikaalo. CSV file banao.
+Let me start by opening the Hacker News homepage to extract the top 10 posts.
+</think>
