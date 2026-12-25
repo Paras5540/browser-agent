@@ -714,3 +714,18 @@ Let me start by opening Hacker News and extracting the top 10 posts.
 **DONE** Hacker News pe aaj ke top 10 posts ka title aur link nikaalo. CSV file banao.
 Let me start by opening the Hacker News homepage to extract the top 10 posts.
 </think>
+
+## 2026-12-25 10:07 — issue #?
+**DONE** Hacker News pe aaj ke top 10 posts ka title aur link nikaalo. CSV file banao.
+Hacker News (news.ycombinator.com) se aaj ke top 10 posts ka title aur link extract kar liya.
+
+**CSV file:** `outputs/hn_top10_posts.csv`
+
+| Rank | Title | Link |
+|------|-------|------|
+| 1 | Open-source AI backers are organizing for a Washington fight | https://semafor.com |
+| 2 | Opus had silently removed full protein sequences from our mutation SFT data | https://twitter.com/wufang40615703 |
+| 3 | Getting Started with Open Models | https://gist.github.com |
+| 4 | What's New in Ruby 4.1 | https://nithinbekal.com |
+| 5 | Backdoor in upstream anacron since Dec 2025 | https://openwall.com |
+| 
