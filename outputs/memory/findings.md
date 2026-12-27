@@ -738,3 +738,16 @@ Hacker News (news.ycombinator.com) se aaj ke top 10 posts ka title aur link extr
 meta/llama-3.3-70b-instruct 410: {"type":"about:blank","title":"Gone","status":410,"detail":"The model 'meta/llama-3.3-70b-instruct' has reached its end of life on 2026-08-26T09:00:00Z and is no longer available."}
 
 ```
+
+## 2026-12-27 10:05 — issue #?
+**DONE** Hacker News pe aaj ke top 10 posts ka title aur link nikaalo. CSV file banao.
+Hacker News (https://news.ycombinator.com) se aaj ke top 10 posts ka title aur link extract kar liya.
+
+**CSV file:** `outputs/hn_top10_posts.csv`
+
+| Rank | Title | Link |
+|------|-------|-------|
+| 1 | Dav1d 1.6.0 Concorde | https://jbkempf.com/blog/2026/dav1d-1.6.0/ |
+| 2 | Frontier AI arrives in laptop-sized open models approximately 11 months later | https://epoch.ai/data-insights/laptop-open-models-eci-gap |
+| 3 | Filling arbitrary shapes with non-overlapping procedural floral patterns | https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/ |
+| 4 | Meta-review identi
