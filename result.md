@@ -1,4 +1,4 @@
-# Task result — SUCCESS
+# Task result — INCOMPLETE
 
 **Goal:** Hacker News pe aaj ke top 10 posts ka title aur link nikaalo. CSV file banao.
 
@@ -51,44 +51,32 @@ Hacker News (https://news.ycombinator.com) se aaj ke top 10 posts ka title aur l
 |------|-------|------|
 | 1 | Binance-hacker-1029 –
 
-**Time:** 7m 30s · **Steps:** 10 · **Phases:** 1
+**Time:** 1m 41s · **Steps:** 6
 
 ---
 
 **Captures** (Files tab me download):
-- [final-task-941185.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/c4a964693b8f7e86d76b6cc237331e6e01147789/outputs/final-task-941185.jpg)
-- [final-task-947937.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/c4a964693b8f7e86d76b6cc237331e6e01147789/outputs/final-task-947937.jpg)
-- [final-task-951993.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/c4a964693b8f7e86d76b6cc237331e6e01147789/outputs/final-task-951993.jpg)
-- [final-task-952556.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/c4a964693b8f7e86d76b6cc237331e6e01147789/outputs/final-task-952556.jpg)
-- [final-task-953089.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/c4a964693b8f7e86d76b6cc237331e6e01147789/outputs/final-task-953089.jpg)
-- [final-task-955033.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/c4a964693b8f7e86d76b6cc237331e6e01147789/outputs/final-task-955033.jpg)
-- [final-task-977000.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/c4a964693b8f7e86d76b6cc237331e6e01147789/outputs/final-task-977000.jpg)
-- [hn_top10_posts.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/c4a964693b8f7e86d76b6cc237331e6e01147789/outputs/hn_top10_posts.jpg)
+- [final-task-941185.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/7a8c0055f713caf8f07c60f125f9fbe281d80ca1/outputs/final-task-941185.jpg)
+- [final-task-947937.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/7a8c0055f713caf8f07c60f125f9fbe281d80ca1/outputs/final-task-947937.jpg)
+- [final-task-951993.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/7a8c0055f713caf8f07c60f125f9fbe281d80ca1/outputs/final-task-951993.jpg)
+- [final-task-952556.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/7a8c0055f713caf8f07c60f125f9fbe281d80ca1/outputs/final-task-952556.jpg)
+- [final-task-953089.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/7a8c0055f713caf8f07c60f125f9fbe281d80ca1/outputs/final-task-953089.jpg)
+- [final-task-955033.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/7a8c0055f713caf8f07c60f125f9fbe281d80ca1/outputs/final-task-955033.jpg)
+- [final-task-977000.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/7a8c0055f713caf8f07c60f125f9fbe281d80ca1/outputs/final-task-977000.jpg)
+- [hn_top10_posts.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/7a8c0055f713caf8f07c60f125f9fbe281d80ca1/outputs/hn_top10_posts.jpg)
 
-Hacker News (https://news.ycombinator.com) se aaj ke top 10 posts ka title aur link extract kar liya.
+## ❌ Agent fail ho gaya
 
-**CSV file:** `outputs/hn_top10_posts.csv`
+```
+meta/llama-3.3-70b-instruct 410: {"type":"about:blank","title":"Gone","status":410,"detail":"The model 'meta/llama-3.3-70b-instruct' has reached its end of life on 2026-08-26T09:00:00Z and is no longer available."}
 
-| Rank | Title | Link |
-|------|-------|-------|
-| 1 | Dav1d 1.6.0 Concorde | https://jbkempf.com/blog/2026/dav1d-1.6.0/ |
-| 2 | Frontier AI arrives in laptop-sized open models approximately 11 months later | https://epoch.ai/data-insights/laptop-open-models-eci-gap |
-| 3 | Filling arbitrary shapes with non-overlapping procedural floral patterns | https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/ |
-| 4 | Meta-review identifies what works and what doesn't, to reduce crime and violence | https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and |
-| 5 | Stryker – What is mutation testing? | https://stryker-mutator.io/docs/ |
-| 6 | You Can't Force People to Fix Things: An Interview with Colin Percival | https://www.saasmag.com/you-cant-force-people-to-fix-things-colin-percival-tarsnap/ |
-| 7 | Dither is a programming language for creative coding | https://dither-lang.netlify.app/ |
-| 8 | Revisiting Windows NT circa April 1991 | https://www.pcjs.org/blog/2026/12/21/ |
-| 9 | WorldFlow – Large-scale Text-to-Video Generation in Representation Space | https://tianxingwu.github.io/pages/WorldFlow/ |
-| 10 | Intel GPU D270: Software Ready for Evolving AI Models | https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html |
-
-Source: https://news.ycombinator.com
+```
 
 ```json
 {
-  "status": "success",
+  "status": "incomplete",
   "goal": "Hacker News pe aaj ke top 10 posts ka title aur link nikaalo. CSV file banao.",
-  "answer": "Hacker News (https://news.ycombinator.com) se aaj ke top 10 posts ka title aur link extract kar liya.\n\n**CSV file:** `outputs/hn_top10_posts.csv`\n\n| Rank | Title | Link |\n|------|-------|-------|\n| 1 | Dav1d 1.6.0 Concorde | https://jbkempf.com/blog/2026/dav1d-1.6.0/ |\n| 2 | Frontier AI arrives in laptop-sized open models approximately 11 months later | https://epoch.ai/data-insights/laptop-open-models-eci-gap |\n| 3 | Filling arbitrary shapes with non-overlapping procedural floral patterns | https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/ |\n| 4 | Meta-review identifies what works and what doesn't, to reduce crime and violence | https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and |\n| 5 | Stryker – What is mutation testing? | https://stryker-mutator.io/docs/ |\n| 6 | You Can't Force People to Fix Things: An Interview with Colin Percival | https://www.saasmag.com/you-cant-force-people-to-fix-things-colin-percival-tarsnap/ |\n| 7 | Dither is a programming language for creative coding | https://dither-lang.netlify.app/ |\n| 8 | Revisiting Windows NT circa April 1991 | https://www.pcjs.org/blog/2026/12/21/ |\n| 9 | WorldFlow – Large-scale Text-to-Video Generation in Representation Space | https://tianxingwu.github.io/pages/WorldFlow/ |\n| 10 | Intel GPU D270: Software Ready for Evolving AI Models | https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html |\n\nSource: https://news.ycombinator.com",
+  "answer": "## ❌ Agent fail ho gaya\n\n```\nmeta/llama-3.3-70b-instruct 410: {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"The model 'meta/llama-3.3-70b-instruct' has reached its end of life on 2026-08-26T09:00:00Z and is no longer available.\"}\n\n```",
   "data": {},
   "captures": [
     "final-task-952556.jpg",
@@ -98,36 +86,29 @@ Source: https://news.ycombinator.com
     "hn_top10_posts.jpg"
   ],
   "files": [
-    "result-1798193220603.md",
     "result-1798277771197.md",
+    "result-1798365909070.md",
     "result-e899545c.md",
     "sites.csv",
     "user_email_setup.md"
   ],
-  "steps": 10,
+  "steps": 6,
   "score": null,
-  "phases": 1
+  "phases": null
 }
 ```
 
-<details><summary>Work report (11 entries)</summary>
+<details><summary>Work report (6 entries)</summary>
 
-- 09:58:19  Plan:
-1. Open https://news.ycombinator.com in browser
-2. Identify top 10 posts by finding first 10 items in the news list
-3. Extract title and URL for each of the 10 posts
-4. Create CSV file with columns: Rank, Title, Link
-5. Save as outputs/hn_top10_posts.csv
-6. Verify file contents match extracted data
-- 09:58:24  khol raha hoon — news.ycombinator.com
-- 10:01:05  extract_json
-- 10:01:05  FAIL extract_json — ERROR: page.evaluate: SyntaxError: Failed to execute 'querySelectorAll' on 'Docu
-- 10:01:08  extract_links
-- 10:01:28  extract_links
-- 10:01:49  extract_links
-- 10:02:25  file bana raha hoon — hn_top10_posts.csv
-- 10:02:41  page ka content padh raha hoon
-- 10:05:08  kaam khatam kar raha hoon
-- 10:05:08  VERIFY Verify: undefined% ✓ poora
+- 11:02:31  Plan:
+1. Open https://news.ycombinator.com
+2. Extract top 10 post titles and their URLs
+3. Create CSV file with columns: Rank, Title, Link
+4. Save as outputs/hn_top10_posts.csv
+- 11:02:37  khol raha hoon — news.ycombinator.com
+- 11:02:38  --- dahl limit — 70s baad wapas, ab agla model
+- 11:02:39  --- Provider switch: dahl → groq (memory carry)
+- 11:02:39  extract_json
+- 11:02:39  --- groq limit — 70s baad wapas, ab agla model
 
 </details>
