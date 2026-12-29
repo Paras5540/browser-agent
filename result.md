@@ -51,19 +51,19 @@ Hacker News (https://news.ycombinator.com) se aaj ke top 10 posts ka title aur l
 |------|-------|------|
 | 1 | Binance-hacker-1029 –
 
-**Time:** 1m 41s · **Steps:** 6
+**Time:** 19s · **Steps:** 3
 
 ---
 
 **Captures** (Files tab me download):
-- [final-task-941185.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/7a8c0055f713caf8f07c60f125f9fbe281d80ca1/outputs/final-task-941185.jpg)
-- [final-task-947937.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/7a8c0055f713caf8f07c60f125f9fbe281d80ca1/outputs/final-task-947937.jpg)
-- [final-task-951993.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/7a8c0055f713caf8f07c60f125f9fbe281d80ca1/outputs/final-task-951993.jpg)
-- [final-task-952556.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/7a8c0055f713caf8f07c60f125f9fbe281d80ca1/outputs/final-task-952556.jpg)
-- [final-task-953089.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/7a8c0055f713caf8f07c60f125f9fbe281d80ca1/outputs/final-task-953089.jpg)
-- [final-task-955033.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/7a8c0055f713caf8f07c60f125f9fbe281d80ca1/outputs/final-task-955033.jpg)
-- [final-task-977000.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/7a8c0055f713caf8f07c60f125f9fbe281d80ca1/outputs/final-task-977000.jpg)
-- [hn_top10_posts.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/7a8c0055f713caf8f07c60f125f9fbe281d80ca1/outputs/hn_top10_posts.jpg)
+- [final-task-941185.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/3286dfe222443883da3fd24e521eb3dd3d81fda6/outputs/final-task-941185.jpg)
+- [final-task-947937.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/3286dfe222443883da3fd24e521eb3dd3d81fda6/outputs/final-task-947937.jpg)
+- [final-task-951993.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/3286dfe222443883da3fd24e521eb3dd3d81fda6/outputs/final-task-951993.jpg)
+- [final-task-952556.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/3286dfe222443883da3fd24e521eb3dd3d81fda6/outputs/final-task-952556.jpg)
+- [final-task-953089.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/3286dfe222443883da3fd24e521eb3dd3d81fda6/outputs/final-task-953089.jpg)
+- [final-task-955033.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/3286dfe222443883da3fd24e521eb3dd3d81fda6/outputs/final-task-955033.jpg)
+- [final-task-977000.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/3286dfe222443883da3fd24e521eb3dd3d81fda6/outputs/final-task-977000.jpg)
+- [hn_top10_posts.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/3286dfe222443883da3fd24e521eb3dd3d81fda6/outputs/hn_top10_posts.jpg)
 
 ## ❌ Agent fail ho gaya
 
@@ -86,29 +86,27 @@ meta/llama-3.3-70b-instruct 410: {"type":"about:blank","title":"Gone","status":4
     "hn_top10_posts.jpg"
   ],
   "files": [
-    "result-1798277771197.md",
     "result-1798365909070.md",
+    "result-1798455774837.md",
     "result-e899545c.md",
     "sites.csv",
     "user_email_setup.md"
   ],
-  "steps": 6,
+  "steps": 3,
   "score": null,
   "phases": null
 }
 ```
 
-<details><summary>Work report (6 entries)</summary>
+<details><summary>Work report (3 entries)</summary>
 
-- 11:02:31  Plan:
-1. Open https://news.ycombinator.com
-2. Extract top 10 post titles and their URLs
-3. Create CSV file with columns: Rank, Title, Link
-4. Save as outputs/hn_top10_posts.csv
-- 11:02:37  khol raha hoon — news.ycombinator.com
-- 11:02:38  --- dahl limit — 70s baad wapas, ab agla model
-- 11:02:39  --- Provider switch: dahl → groq (memory carry)
-- 11:02:39  extract_json
-- 11:02:39  --- groq limit — 70s baad wapas, ab agla model
+- 10:38:14  Plan:
+1. Open https://news.ycombinator.com.  
+2. Scrape the first 10 post titles and their URLs from the page.  
+3. Create a CSV with columns Rank, Title, Link and fill rows 1‑10.  
+4. Save the CSV to `outputs/hn_top10_posts.csv`.  
+5. Confirm the file exists and contains 10 rows.
+- 10:38:14  khol raha hoon — news.ycombinator.com
+- 10:38:15  --- groq limit — 70s baad wapas, ab agla model
 
 </details>
