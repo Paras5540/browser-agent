@@ -51,19 +51,19 @@ Hacker News (https://news.ycombinator.com) se aaj ke top 10 posts ka title aur l
 |------|-------|------|
 | 1 | Binance-hacker-1029 –
 
-**Time:** 19s · **Steps:** 3
+**Time:** 17s · **Steps:** 3
 
 ---
 
 **Captures** (Files tab me download):
-- [final-task-941185.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/3286dfe222443883da3fd24e521eb3dd3d81fda6/outputs/final-task-941185.jpg)
-- [final-task-947937.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/3286dfe222443883da3fd24e521eb3dd3d81fda6/outputs/final-task-947937.jpg)
-- [final-task-951993.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/3286dfe222443883da3fd24e521eb3dd3d81fda6/outputs/final-task-951993.jpg)
-- [final-task-952556.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/3286dfe222443883da3fd24e521eb3dd3d81fda6/outputs/final-task-952556.jpg)
-- [final-task-953089.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/3286dfe222443883da3fd24e521eb3dd3d81fda6/outputs/final-task-953089.jpg)
-- [final-task-955033.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/3286dfe222443883da3fd24e521eb3dd3d81fda6/outputs/final-task-955033.jpg)
-- [final-task-977000.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/3286dfe222443883da3fd24e521eb3dd3d81fda6/outputs/final-task-977000.jpg)
-- [hn_top10_posts.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/3286dfe222443883da3fd24e521eb3dd3d81fda6/outputs/hn_top10_posts.jpg)
+- [final-task-941185.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/876103a91a23fa814a18dc87ddc6f6fb877db722/outputs/final-task-941185.jpg)
+- [final-task-947937.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/876103a91a23fa814a18dc87ddc6f6fb877db722/outputs/final-task-947937.jpg)
+- [final-task-951993.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/876103a91a23fa814a18dc87ddc6f6fb877db722/outputs/final-task-951993.jpg)
+- [final-task-952556.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/876103a91a23fa814a18dc87ddc6f6fb877db722/outputs/final-task-952556.jpg)
+- [final-task-953089.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/876103a91a23fa814a18dc87ddc6f6fb877db722/outputs/final-task-953089.jpg)
+- [final-task-955033.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/876103a91a23fa814a18dc87ddc6f6fb877db722/outputs/final-task-955033.jpg)
+- [final-task-977000.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/876103a91a23fa814a18dc87ddc6f6fb877db722/outputs/final-task-977000.jpg)
+- [hn_top10_posts.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/876103a91a23fa814a18dc87ddc6f6fb877db722/outputs/hn_top10_posts.jpg)
 
 ## ❌ Agent fail ho gaya
 
@@ -86,8 +86,8 @@ meta/llama-3.3-70b-instruct 410: {"type":"about:blank","title":"Gone","status":4
     "hn_top10_posts.jpg"
   ],
   "files": [
-    "result-1798365909070.md",
     "result-1798455774837.md",
+    "result-1798540712249.md",
     "result-e899545c.md",
     "sites.csv",
     "user_email_setup.md"
@@ -100,13 +100,14 @@ meta/llama-3.3-70b-instruct 410: {"type":"about:blank","title":"Gone","status":4
 
 <details><summary>Work report (3 entries)</summary>
 
-- 10:38:14  Plan:
-1. Open https://news.ycombinator.com.  
-2. Scrape the first 10 post titles and their URLs from the page.  
-3. Create a CSV with columns Rank, Title, Link and fill rows 1‑10.  
-4. Save the CSV to `outputs/hn_top10_posts.csv`.  
-5. Confirm the file exists and contains 10 rows.
-- 10:38:14  khol raha hoon — news.ycombinator.com
-- 10:38:15  --- groq limit — 70s baad wapas, ab agla model
+- 10:27:12  Plan:
+1. Open https://news.ycombinator.com  
+2. Locate the first 10 `<tr class="athing">` rows and extract each post's title text and the `<a>` href link  
+3. Store the extracted data in a list of dictionaries with keys `Rank`, `Title`, `Link`  
+4. Convert the list to CSV format with headers `Rank,Title,Link`  
+5. Write the CSV content to `outputs/hn_top10_posts.csv`  
+6. Verify the file exists and contains 10 rows of data.
+- 10:27:13  extract_json
+- 10:27:13  --- groq limit — 70s baad wapas, ab agla model
 
 </details>
