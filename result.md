@@ -51,19 +51,19 @@ Hacker News (https://news.ycombinator.com) se aaj ke top 10 posts ka title aur l
 |------|-------|------|
 | 1 | Binance-hacker-1029 –
 
-**Time:** 24s · **Steps:** 3
+**Time:** 18s · **Steps:** 3
 
 ---
 
 **Captures** (Files tab me download):
-- [final-task-941185.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/ed4bd4c117f9b464b8bae757dd5408d5ed839153/outputs/final-task-941185.jpg)
-- [final-task-947937.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/ed4bd4c117f9b464b8bae757dd5408d5ed839153/outputs/final-task-947937.jpg)
-- [final-task-951993.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/ed4bd4c117f9b464b8bae757dd5408d5ed839153/outputs/final-task-951993.jpg)
-- [final-task-952556.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/ed4bd4c117f9b464b8bae757dd5408d5ed839153/outputs/final-task-952556.jpg)
-- [final-task-953089.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/ed4bd4c117f9b464b8bae757dd5408d5ed839153/outputs/final-task-953089.jpg)
-- [final-task-955033.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/ed4bd4c117f9b464b8bae757dd5408d5ed839153/outputs/final-task-955033.jpg)
-- [final-task-977000.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/ed4bd4c117f9b464b8bae757dd5408d5ed839153/outputs/final-task-977000.jpg)
-- [hn_top10_posts.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/ed4bd4c117f9b464b8bae757dd5408d5ed839153/outputs/hn_top10_posts.jpg)
+- [final-task-941185.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/79170007fba6b2986aee511d339448f2354664ca/outputs/final-task-941185.jpg)
+- [final-task-947937.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/79170007fba6b2986aee511d339448f2354664ca/outputs/final-task-947937.jpg)
+- [final-task-951993.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/79170007fba6b2986aee511d339448f2354664ca/outputs/final-task-951993.jpg)
+- [final-task-952556.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/79170007fba6b2986aee511d339448f2354664ca/outputs/final-task-952556.jpg)
+- [final-task-953089.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/79170007fba6b2986aee511d339448f2354664ca/outputs/final-task-953089.jpg)
+- [final-task-955033.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/79170007fba6b2986aee511d339448f2354664ca/outputs/final-task-955033.jpg)
+- [final-task-977000.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/79170007fba6b2986aee511d339448f2354664ca/outputs/final-task-977000.jpg)
+- [hn_top10_posts.jpg](https://raw.githubusercontent.com/Paras5540/browser-agent/79170007fba6b2986aee511d339448f2354664ca/outputs/hn_top10_posts.jpg)
 
 ## ❌ Agent fail ho gaya
 
@@ -86,8 +86,8 @@ meta/llama-3.3-70b-instruct 410: {"type":"about:blank","title":"Gone","status":4
     "hn_top10_posts.jpg"
   ],
   "files": [
-    "result-1798626448416.md",
     "result-1798712759166.md",
+    "result-1798800674510.md",
     "result-e899545c.md",
     "sites.csv",
     "user_email_setup.md"
@@ -100,14 +100,14 @@ meta/llama-3.3-70b-instruct 410: {"type":"about:blank","title":"Gone","status":4
 
 <details><summary>Work report (3 entries)</summary>
 
-- 10:50:51  Plan:
-1. Open https://news.ycombinator.com/  
-2. Locate the first 10 `<tr class="athing">` rows and extract each post’s title text and the `<a>` href link.  
-3. Store each record as a tuple (rank, title, link).  
-4. Create a CSV file named `outputs/hn_top10_posts.csv`.  
-5. Write header row `Rank,Title,Link` and then write each tuple as a new CSV row.  
-6. Verify the CSV file contains 10 rows with correct data.
-- 10:50:51  web pe dhoondh raha hoon — "Hacker News top 10 posts today"
-- 10:50:59  --- groq limit — 70s baad wapas, ab agla model
+- 10:03:07  Plan:
+1. Open https://news.ycombinator.com/ in a browser.  
+2. Locate the first 10 post rows (class `athing`) and extract each post’s title text and the `<a>` href link.  
+3. Store the extracted data in a list of dictionaries with keys `Rank`, `Title`, `Link`.  
+4. Create a CSV writer and write a header row (`Rank,Title,Link`).  
+5. Iterate over the list, writing each row to `outputs/hn_top10_posts.csv`.  
+6. Verify the CSV file exists and contains 10 rows with non‑empty title and link fields.
+- 10:03:07  extract_json
+- 10:03:09  --- groq limit — 70s baad wapas, ab agla model
 
 </details>
